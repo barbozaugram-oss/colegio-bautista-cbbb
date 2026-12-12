@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth" style="color-scheme: light only;">
 <head>
@@ -7,14 +6,11 @@
   <meta name="color-scheme" content="light only">
   <meta name="theme-color" content="#FFFFFF">
   <title>Colegio Bautista Boliviano Brasileño | Santa Cruz - Bolivia</title>
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Tipografías institucionales -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Iconos Lucide -->
-  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
+  <link rel="preconnect" href="[https://fonts.googleapis.com](https://fonts.googleapis.com)">
+  <link rel="preconnect" href="[https://fonts.gstatic.com](https://fonts.gstatic.com)" crossorigin>
+  <link href="[https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap](https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap)" rel="stylesheet">
+  <script src="[https://unpkg.com/lucide@latest](https://unpkg.com/lucide@latest)"></script>
   <script>
     tailwind.config = {
       darkMode: 'class',
@@ -41,7 +37,6 @@
     }
   </script>
   <style>
-    /* Forzar modo claro puro (#FFFFFF) en todos los dispositivos y orientaciones */
     :root {
       color-scheme: light only !important;
       supported-color-schemes: light !important;
@@ -60,12 +55,10 @@
       background-position: center;
       filter: contrast(1.04) saturate(1.03);
     }
-    /* Evitar transformaciones a mayúsculas automáticas en títulos de tarjetas */
     .card-title-exact {
       text-transform: none !important;
       font-variant-caps: normal !important;
     }
-    /* Carrusel horizontal táctil con desplazamiento suave y sin barras visibles */
     .h-carousel {
       display: flex;
       overflow-x: auto;
@@ -86,16 +79,14 @@
 </head>
 <body class="force-white bg-white text-inst-ink font-sans antialiased" style="background-color: #FFFFFF !important; color-scheme: light only;">
 
-  <!-- Encabezado principal sobre fondo blanco puro -->
   <header class="sticky top-0 z-40 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 force-white bg-white" style="background-color: #FFFFFF !important;">
       <div class="flex justify-between items-center h-20">
-        <!-- Escudo institucional -->
         <a href="#inicio" class="flex items-center gap-3.5 group">
           <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl force-white bg-white border border-[#084D0B]/20 p-1 flex items-center justify-center shrink-0">
             <img
               id="school-logo-img"
-              src="https://drive.google.com/uc?export=view&id=19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ"
+              src="[https://drive.google.com/uc?export=view&id=19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ](https://drive.google.com/uc?export=view&id=19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ)"
               data-drive-id="19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ"
               alt="Escudo Colegio Bautista Boliviano Brasileño"
               class="w-full h-full object-contain"
@@ -112,7 +103,6 @@
           </div>
         </a>
 
-        <!-- Navegación en escritorio -->
         <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-inst-muted">
           <a href="#inicio" class="hover:text-inst-green transition py-1">Inicio</a>
           <a href="#historia" class="hover:text-inst-green transition py-1">Historia</a>
@@ -122,10 +112,9 @@
           <a href="#contactos" class="hover:text-inst-green transition py-1">Contactos</a>
         </nav>
 
-        <!-- Acceso rápido a consulta / WhatsApp -->
         <div class="hidden sm:flex items-center">
           <a
-            href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
+            href="[https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o](https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o)."
             target="_blank"
             rel="noopener noreferrer"
             class="bg-inst-green hover:bg-inst-moss text-white text-sm font-bold px-5 py-2.5 rounded-xl transition inline-flex items-center gap-2"
@@ -135,7 +124,6 @@
           </a>
         </div>
 
-        <!-- Botón menú móvil -->
         <button
           id="mobile-menu-btn"
           type="button"
@@ -148,7 +136,6 @@
       </div>
     </div>
 
-    <!-- Menú móvil desplegable -->
     <div id="mobile-menu" class="hidden lg:hidden force-white bg-white border-t border-[#084D0B]/20 px-4 py-4 space-y-1" style="background-color: #FFFFFF !important;">
       <a href="#inicio" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Inicio</a>
       <a href="#historia" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Historia</a>
@@ -157,7 +144,7 @@
       <a href="#logros-2026" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Logros 2026</a>
       <a href="#contactos" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Contactos</a>
       <a
-        href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
+        href="[https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o](https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o)."
         target="_blank"
         rel="noopener noreferrer"
         class="w-full mt-2 bg-inst-green hover:bg-inst-moss text-white text-sm font-bold px-4 py-2.5 rounded-xl transition inline-flex items-center justify-center gap-2"
@@ -168,11 +155,10 @@
     </div>
   </header>
 
-  <!-- Apartado pequeño exclusivo para celular con enlace directo a WhatsApp (+591 62193905) -->
   <div id="celular-whatsapp" class="sm:hidden force-white bg-white border-b border-[#084D0B]/20 px-4 py-2" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
       <a
-        href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20comunicarme%20por%20WhatsApp%20con%20el%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
+        href="[https://wa.me/59162193905?text=Hola%2C%20quisiera%20comunicarme%20por%20WhatsApp%20con%20el%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o](https://wa.me/59162193905?text=Hola%2C%20quisiera%20comunicarme%20por%20WhatsApp%20con%20el%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o)."
         target="_blank"
         rel="noopener noreferrer"
         class="w-full force-white bg-white hover:border-inst-moss border border-inst-green rounded-xl px-3.5 py-2 flex items-center justify-between text-xs font-extrabold text-inst-green transition"
@@ -190,27 +176,17 @@
     </div>
   </div>
 
-  <!-- Portada con fachada principal clara -->
   <section id="inicio" class="relative force-white bg-white border-b border-[#084D0B]/20 overflow-hidden" style="background-color: #FFFFFF !important;">
-    <!-- Contenedor de fondo limpio sin texto alt roto -->
-    <div
-      id="hero-facade-bg"
-      aria-hidden="true"
-      class="hero-facade absolute inset-0 w-full h-full opacity-25 pointer-events-none"
-    ></div>
     <img
       id="hero-facade-img"
-      src="https://drive.google.com/uc?export=view&id=1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy"
+      src="[https://drive.google.com/uc?export=view&id=1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy](https://drive.google.com/uc?export=view&id=1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy)"
       data-drive-id="1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy"
-      alt=""
-      aria-hidden="true"
-      onload="applyHeroFacadeBackground(this)"
+      alt="Fachada principal del Colegio Bautista Boliviano Brasileño"
+      class="hero-facade absolute inset-0 w-full h-full object-cover opacity-85 pointer-events-none"
       onerror="handleDriveImageError(this, 'Fachada Principal · CBBB')"
-      class="hidden pointer-events-none"
     >
 
-    <!-- Velo blanco suave para conservar claridad de la fachada -->
-    <div class="absolute inset-0 bg-white/55 pointer-events-none"></div>
+    <div class="absolute inset-0 bg-white/45 pointer-events-none"></div>
 
     <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-24 text-center">
       <div class="inline-flex items-center gap-2 force-white bg-white border border-inst-goldBright px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-extrabold tracking-wide text-inst-green mb-4 sm:mb-6" style="background-color: #FFFFFF !important;">
@@ -240,7 +216,6 @@
     </div>
   </section>
 
-  <!-- Sección 1: Historia (Carrusel Horizontal Deslizable) -->
   <section id="historia" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-10">
@@ -345,7 +320,6 @@
     </div>
   </section>
 
-  <!-- Sección 2: Uniformes (Carrusel Horizontal Deslizable) -->
   <section id="uniformes" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6 sm:mb-10">
@@ -386,13 +360,12 @@
       </div>
 
       <div id="uniforms-carousel" class="h-carousel gap-4 sm:gap-6 pb-2" onscroll="updateDots('uniforms-carousel', 'uniforms-dots')">
-        <!-- Imagen modelo: solo título e imagen ampliable, sin descripción, precio, talla ni WhatsApp -->
         <article class="uniform-card h-slide w-[85%] sm:w-[46%] lg:w-[32%] force-white bg-white rounded-2xl border border-[#084D0B]/20 overflow-hidden flex flex-col justify-between" data-category="diario" data-uniform-name="Imagen modelo" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 sm:h-64 force-white bg-white border-b border-[#084D0B]/15 flex items-center justify-center p-4" style="background-color: #FFFFFF !important;">
               <img
                 id="img-u1"
-                src="https://drive.google.com/uc?export=view&id=1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3"
+                src="[https://drive.google.com/uc?export=view&id=1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3](https://drive.google.com/uc?export=view&id=1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3)"
                 data-drive-id="1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3"
                 alt="Imagen modelo"
                 onclick="openImageLightbox('img-u1', 'Imagen modelo', 'uniforms')"
@@ -417,13 +390,12 @@
           </div>
         </article>
 
-        <!-- Uniforme Blanco -->
         <article class="uniform-card h-slide w-[85%] sm:w-[46%] lg:w-[32%] force-white bg-white rounded-2xl border border-[#084D0B]/20 overflow-hidden flex flex-col justify-between" data-category="diario" data-uniform-name="Uniforme Blanco" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 sm:h-64 force-white bg-white border-b border-[#084D0B]/15 flex items-center justify-center p-4" style="background-color: #FFFFFF !important;">
               <img
                 id="img-u2"
-                src="https://drive.google.com/uc?export=view&id=1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe"
+                src="[https://drive.google.com/uc?export=view&id=1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe](https://drive.google.com/uc?export=view&id=1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe)"
                 data-drive-id="1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe"
                 alt="Uniforme Blanco"
                 onclick="openImageLightbox('img-u2', 'Uniforme Blanco', 'uniforms')"
@@ -496,7 +468,7 @@ Talla 2XL : 135bs</p>
                 </select>
                 <a
                   id="wa-link-u2"
-                  href="https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20Blanco."
+                  href="[https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20Blanco](https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20Blanco)."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="w-full bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-3 rounded-xl transition inline-flex items-center justify-center gap-1.5"
@@ -516,13 +488,12 @@ Talla 2XL : 135bs</p>
           </div>
         </article>
 
-        <!-- Uniforme de Educación Física -->
         <article class="uniform-card h-slide w-[85%] sm:w-[46%] lg:w-[32%] force-white bg-white rounded-2xl border border-[#084D0B]/20 overflow-hidden flex flex-col justify-between" data-category="deportivo" data-uniform-name="Uniforme de Educación Física" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 sm:h-64 force-white bg-white border-b border-[#084D0B]/15 flex items-center justify-center p-4" style="background-color: #FFFFFF !important;">
               <img
                 id="img-u3"
-                src="https://drive.google.com/uc?export=view&id=1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF"
+                src="[https://drive.google.com/uc?export=view&id=1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF](https://drive.google.com/uc?export=view&id=1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF)"
                 data-drive-id="1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF"
                 alt="Uniforme de Educación Física"
                 onclick="openImageLightbox('img-u3', 'Uniforme de Educación Física', 'uniforms')"
@@ -595,7 +566,7 @@ Talla 2XL : 135bs</p>
                 </select>
                 <a
                   id="wa-link-u3"
-                  href="https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20de%20Educaci%C3%B3n%20F%C3%ADsica."
+                  href="[https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20de%20Educaci%C3%B3n%20F%C3%ADsica](https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20de%20Educaci%C3%B3n%20F%C3%ADsica)."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="w-full bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-3 rounded-xl transition inline-flex items-center justify-center gap-1.5"
@@ -624,7 +595,6 @@ Talla 2XL : 135bs</p>
     </div>
   </section>
 
-  <!-- Sección 3: Actividades 2026 (Carrusel Horizontal Deslizable) -->
   <section id="actividades-2026" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-10">
@@ -651,13 +621,12 @@ Talla 2XL : 135bs</p>
       </div>
 
       <div id="activities-carousel" class="h-carousel gap-4 sm:gap-6 pb-2" onscroll="updateDots('activities-carousel', 'activities-dots')">
-        <!-- FEXPOARTE "SARELY" 2026 con 4 fotos -->
         <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
               <img
                 id="fexpoarte-main-img"
-                src="https://drive.google.com/uc?export=view&id=1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY"
+                src="[https://drive.google.com/uc?export=view&id=1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY](https://drive.google.com/uc?export=view&id=1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY)"
                 data-drive-id="1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY"
                 alt='FEXPOARTE "SARELY" 2026'
                 onclick="openImageLightbox('fexpoarte-main-img', 'FEXPOARTE \"SARELY\" 2026', 'activities')"
@@ -714,13 +683,12 @@ Talla 2XL : 135bs</p>
           </div>
         </article>
 
-        <!-- Día de la familia -->
         <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
               <img
                 id="dia-familia-img"
-                src="https://lh3.googleusercontent.com/d/1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN=w1200"
+                src="[https://lh3.googleusercontent.com/d/1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN=w1200](https://lh3.googleusercontent.com/d/1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN=w1200)"
                 data-drive-id="1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN"
                 alt="Día de la familia"
                 onclick="openImageLightbox('dia-familia-img', 'Día de la familia', 'activities')"
@@ -759,13 +727,12 @@ Talla 2XL : 135bs</p>
           </div>
         </article>
 
-        <!-- Noche de campeones -->
         <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
               <img
                 id="noche-campeones-img"
-                src="https://lh3.googleusercontent.com/d/1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3=w1200"
+                src="[https://lh3.googleusercontent.com/d/1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3=w1200](https://lh3.googleusercontent.com/d/1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3=w1200)"
                 data-drive-id="1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3"
                 alt="Noche de campeones"
                 onclick="openImageLightbox('noche-campeones-img', 'Noche de campeones', 'activities')"
@@ -804,7 +771,6 @@ Talla 2XL : 135bs</p>
           </div>
         </article>
 
-        <!-- Tarjeta adicional de actividades formativas -->
         <article class="h-slide w-[85%] sm:w-[48%] lg:w-[30%] force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <span class="inline-block border border-[#084D0B]/25 text-inst-green text-[11px] font-extrabold px-2.5 py-0.5 rounded-md mb-3">
@@ -832,19 +798,18 @@ Talla 2XL : 135bs</p>
     </div>
   </section>
 
-  <!-- Sección 4: Logros 2026 (Carrusel Horizontal Deslizable) -->
   <section id="logros-2026" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-10">
         <div>
           <span class="inline-block bg-inst-goldBright text-inst-green text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-md mb-2">
-            Orgullo Institucional
+            Excelencia Estudiantil
           </span>
           <h2 class="card-title-exact font-serif text-2xl sm:text-4xl font-bold text-inst-green">
             Logros 2026
           </h2>
           <p class="text-inst-muted mt-1 text-xs sm:text-base">
-            Desliza horizontalmente para conocer los destacados logros académicos, artísticos y deportivos del año 2026.
+            Reconocimientos, campeonatos y distinciones alcanzadas por nuestra comunidad educativa en 2026.
           </p>
         </div>
 
@@ -859,18 +824,17 @@ Talla 2XL : 135bs</p>
       </div>
 
       <div id="achievements-carousel" class="h-carousel gap-4 sm:gap-6 pb-2" onscroll="updateDots('achievements-carousel', 'achievements-dots')">
-        <!-- Campeones del FESTICOR 2026 con galería de 3 fotos -->
         <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
               <img
                 id="festicor-main-img"
-                src="https://drive.google.com/uc?export=view&id=1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN"
+                src="[https://drive.google.com/uc?export=view&id=1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN](https://drive.google.com/uc?export=view&id=1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN)"
                 data-drive-id="1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN"
                 alt="🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆"
                 onclick="openImageLightbox('festicor-main-img', '🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆', 'achievements')"
                 class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'CAMPEONES DEL FESTICOR 2026')"
+                onerror="handleDriveImageError(this, 'Campeones FESTICOR 2026')"
               >
               <span class="card-title-exact absolute top-3 left-3 bg-inst-goldBright text-inst-green text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
                 Logros 2026
@@ -885,27 +849,27 @@ Talla 2XL : 135bs</p>
                 🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆
               </h3>
               <p class="text-xs sm:text-sm text-inst-muted leading-relaxed mb-3.5">
-                Nuestros estudiantes obtuvieron el primer lugar en FESTICOR 2026. Selecciona una foto para ver las 3 imágenes:
+                Título obtenido con talento, disciplina y espíritu institucional en FESTICOR 2026. Selecciona una foto para ver las 3 imágenes:
               </p>
 
-              <div class="flex flex-wrap gap-1.5" role="group" aria-label="Galería CAMPEONES DEL FESTICOR 2026">
+              <div class="flex flex-wrap gap-1.5" role="group" aria-label="Galería Campeones FESTICOR 2026">
                 <button
                   type="button"
-                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN', 1, 3, 'CAMPEONES DEL FESTICOR 2026 - 1', this)"
+                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN', 1, 3, 'Campeones FESTICOR 2026 - 1', this)"
                   class="festicor-thumb-btn bg-inst-green text-white px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
                 >
                   Foto 1
                 </button>
                 <button
                   type="button"
-                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1xlBVolEXsWjygZzy-YzM7O_mOXiLVZaz', 2, 3, 'CAMPEONES DEL FESTICOR 2026 - 2', this)"
+                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1xlBVolEXsWjygZzy-YzM7O_mOXiLVZaz', 2, 3, 'Campeones FESTICOR 2026 - 2', this)"
                   class="festicor-thumb-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
                 >
                   Foto 2
                 </button>
                 <button
                   type="button"
-                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1ie_39sH5T5Vk7eLctVTtK8zLaQate-Rv', 3, 3, 'CAMPEONES DEL FESTICOR 2026 - 3', this)"
+                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1ie_39sH5T5Vk7eLctVTtK8zLaQate-Rv', 3, 3, 'Campeones FESTICOR 2026 - 3', this)"
                   class="festicor-thumb-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
                 >
                   Foto 3
@@ -915,13 +879,12 @@ Talla 2XL : 135bs</p>
           </div>
         </article>
 
-        <!-- Campeona natación · Victoria Micaela Núñez -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
+        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[36%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
               <img
                 id="logro-natacion-img"
-                src="https://drive.google.com/uc?export=view&id=1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1"
+                src="[https://drive.google.com/uc?export=view&id=1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1](https://drive.google.com/uc?export=view&id=1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1)"
                 data-drive-id="1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1"
                 alt="Campeona natación · Victoria Micaela Núñez"
                 onclick="openImageLightbox('logro-natacion-img', 'Campeona natación · Victoria Micaela Núñez', 'achievements')"
@@ -929,12 +892,12 @@ Talla 2XL : 135bs</p>
                 onerror="handleDriveImageError(this, 'Campeona natación · Victoria Micaela Núñez')"
               >
               <span class="card-title-exact absolute top-3 left-3 bg-inst-green text-white text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Logros 2026
+                Deportes 2026
               </span>
               <button
                 type="button"
                 onclick="openImageLightbox('logro-natacion-img', 'Campeona natación · Victoria Micaela Núñez', 'achievements')"
-                aria-label="Ampliar fotografía de Campeona natación · Victoria Micaela Núñez"
+                aria-label="Ampliar fotografía de Campeona natación"
                 class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
                 style="background-color: #FFFFFF !important;"
               >
@@ -948,25 +911,24 @@ Talla 2XL : 135bs</p>
                 Campeona natación · Victoria Micaela Núñez
               </h3>
               <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Destacada participación y título en natación representando al Colegio Bautista Boliviano Brasileño en la gestión 2026.
+                Destacada participación y campeonato en natación representando al Colegio Bautista Boliviano Brasileño en 2026.
               </p>
             </div>
           </div>
           <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Deportes CBBB 2026</span>
+            <span class="card-title-exact font-bold text-inst-green">Orgullo Deportivo CBBB</span>
             <button type="button" onclick="openImageLightbox('logro-natacion-img', 'Campeona natación · Victoria Micaela Núñez', 'achievements')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
               Ampliar imagen
             </button>
           </div>
         </article>
 
-        <!-- Campeones Química -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
+        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[36%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
               <img
                 id="logro-quimica-img"
-                src="https://drive.google.com/uc?export=view&id=1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA"
+                src="[https://drive.google.com/uc?export=view&id=1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA](https://drive.google.com/uc?export=view&id=1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA)"
                 data-drive-id="1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA"
                 alt="Campeones Química"
                 onclick="openImageLightbox('logro-quimica-img', 'Campeones Química', 'achievements')"
@@ -974,7 +936,7 @@ Talla 2XL : 135bs</p>
                 onerror="handleDriveImageError(this, 'Campeones Química')"
               >
               <span class="card-title-exact absolute top-3 left-3 bg-inst-goldBright text-inst-green text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Logros 2026
+                Académico 2026
               </span>
               <button
                 type="button"
@@ -993,25 +955,24 @@ Talla 2XL : 135bs</p>
                 Campeones Química
               </h3>
               <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Excelencia académica y científica de nuestros estudiantes campeones en Química durante el año 2026.
+                Reconocimiento al rendimiento científico y trabajo en equipo de nuestros estudiantes en Química durante la gestión 2026.
               </p>
             </div>
           </div>
           <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Ciencias CBBB 2026</span>
+            <span class="card-title-exact font-bold text-inst-green">Excelencia Académica CBBB</span>
             <button type="button" onclick="openImageLightbox('logro-quimica-img', 'Campeones Química', 'achievements')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
               Ampliar imagen
             </button>
           </div>
         </article>
 
-        <!-- Campeona de gimnasia · Bruna Leticia Aguilar Paniagua -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
+        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[36%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
               <img
                 id="logro-gimnasia-img"
-                src="https://drive.google.com/uc?export=view&id=1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF"
+                src="[https://drive.google.com/uc?export=view&id=1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF](https://drive.google.com/uc?export=view&id=1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF)"
                 data-drive-id="1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF"
                 alt="Campeona de gimnasia · Bruna Leticia Aguilar Paniagua"
                 onclick="openImageLightbox('logro-gimnasia-img', 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua', 'achievements')"
@@ -1019,12 +980,12 @@ Talla 2XL : 135bs</p>
                 onerror="handleDriveImageError(this, 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua')"
               >
               <span class="card-title-exact absolute top-3 left-3 bg-inst-green text-white text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Logros 2026
+                Deportes 2026
               </span>
               <button
                 type="button"
                 onclick="openImageLightbox('logro-gimnasia-img', 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua', 'achievements')"
-                aria-label="Ampliar fotografía de Campeona de gimnasia · Bruna Leticia Aguilar Paniagua"
+                aria-label="Ampliar fotografía de Campeona de gimnasia"
                 class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
                 style="background-color: #FFFFFF !important;"
               >
@@ -1038,12 +999,12 @@ Talla 2XL : 135bs</p>
                 Campeona de gimnasia · Bruna Leticia Aguilar Paniagua
               </h3>
               <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Brillante desempeño y campeonato en gimnasia de Bruna Leticia Aguilar Paniagua, orgullo del Colegio Bautista Boliviano Brasileño en 2026.
+                Logro sobresaliente en gimnasia que enaltece la constancia y formación integral de nuestra estudiante en 2026.
               </p>
             </div>
           </div>
           <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Deportes CBBB 2026</span>
+            <span class="card-title-exact font-bold text-inst-green">Orgullo Deportivo CBBB</span>
             <button type="button" onclick="openImageLightbox('logro-gimnasia-img', 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua', 'achievements')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
               Ampliar imagen
             </button>
@@ -1060,7 +1021,6 @@ Talla 2XL : 135bs</p>
     </div>
   </section>
 
-  <!-- Sección 5: Contactos -->
   <section id="contactos" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-6 sm:mb-10">
@@ -1089,7 +1049,7 @@ Talla 2XL : 135bs</p>
             </p>
           </div>
           <a
-            href="https://wa.me/59169089236?text=Hola%2C%20quisiera%20consultar%20sobre%20los%20uniformes%20del%20colegio."
+            href="[https://wa.me/59169089236?text=Hola%2C%20quisiera%20consultar%20sobre%20los%20uniformes%20del%20colegio](https://wa.me/59169089236?text=Hola%2C%20quisiera%20consultar%20sobre%20los%20uniformes%20del%20colegio)."
             target="_blank"
             rel="noopener noreferrer"
             class="mt-4 bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-4 rounded-xl transition inline-flex items-center justify-center gap-2"
@@ -1112,7 +1072,7 @@ Talla 2XL : 135bs</p>
             </p>
           </div>
           <a
-            href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
+            href="[https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o](https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o)."
             target="_blank"
             rel="noopener noreferrer"
             class="mt-4 bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-4 rounded-xl transition inline-flex items-center justify-center gap-2"
@@ -1135,7 +1095,7 @@ Talla 2XL : 135bs</p>
             </p>
           </div>
           <a
-            href="https://wa.me/59174170131?text=Hola%2C%20quisiera%20consultar%20sobre%20licencia%20para%20alumno%20(Regencia)."
+            href="[https://wa.me/59174170131?text=Hola%2C%20quisiera%20consultar%20sobre%20licencia%20para%20alumno%20(Regencia](https://wa.me/59174170131?text=Hola%2C%20quisiera%20consultar%20sobre%20licencia%20para%20alumno%20(Regencia))."
             target="_blank"
             rel="noopener noreferrer"
             class="mt-4 bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-4 rounded-xl transition inline-flex items-center justify-center gap-2"
@@ -1148,7 +1108,6 @@ Talla 2XL : 135bs</p>
     </div>
   </section>
 
-  <!-- Pie de página sobre blanco puro -->
   <footer id="contacto" class="force-white bg-white border-t-4 border-inst-green pt-12 pb-8" style="background-color: #FFFFFF !important;">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-[#084D0B]/15">
@@ -1206,7 +1165,6 @@ Talla 2XL : 135bs</p>
     </div>
   </footer>
 
-  <!-- Modal informativo para detalles de uniformes -->
   <div id="info-modal" class="hidden fixed inset-0 z-50 bg-black/30 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
     <div class="force-white bg-white border-2 border-inst-green rounded-2xl max-w-md w-full p-6" style="background-color: #FFFFFF !important;">
       <div class="flex items-start justify-between gap-3 mb-3">
@@ -1228,7 +1186,6 @@ Talla 2XL : 135bs</p>
     </div>
   </div>
 
-  <!-- Visor ampliado de fotografías (modelos, uniformes, actividades y logros) -->
   <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
     <div class="force-white bg-white border-2 border-inst-green rounded-2xl max-w-3xl w-full p-4 sm:p-6" style="background-color: #FFFFFF !important;">
       <div class="flex items-center justify-between gap-3 mb-3">
@@ -1293,7 +1250,6 @@ Talla 2XL : 135bs</p>
     </div>
   </div>
 
-  <!-- Modal de consulta rápida -->
   <div id="contact-modal" class="hidden fixed inset-0 z-50 bg-black/30 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
     <div class="force-white bg-white border-2 border-inst-green rounded-2xl max-w-md w-full p-6" style="background-color: #FFFFFF !important;">
       <div class="flex items-start justify-between gap-3 mb-3">
@@ -1342,7 +1298,6 @@ Talla 2XL : 135bs</p>
   </div>
 
   <script>
-    // Inicializar iconos Lucide de forma segura
     function initIcons() {
       try {
         if (window.lucide && typeof window.lucide.createIcons === 'function') {
@@ -1353,7 +1308,6 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Desplazar carruseles horizontales con botones flecha
     function scrollCarousel(carouselId, direction) {
       try {
         const container = document.getElementById(carouselId);
@@ -1369,22 +1323,34 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Construir lista ordenada de URLs directas de Google Drive para un ID de archivo
+    function handleImageFallback(imgElement, labelText) {
+      try {
+        if (!imgElement || !imgElement.parentElement) return;
+        const placeholder = document.createElement('div');
+        placeholder.className = 'w-full h-full force-white bg-white flex flex-col items-center justify-center text-center p-4 text-inst-green';
+        placeholder.style.backgroundColor = '#FFFFFF';
+        placeholder.innerHTML = `
+          <span class="card-title-exact text-xs font-extrabold tracking-wide text-inst-green border border-[#084D0B]/30 px-3 py-1 rounded-lg mb-1.5">Colegio Bautista</span>
+          <span class="card-title-exact text-xs font-semibold text-inst-muted">${labelText || 'Imagen institucional'}</span>
+        `;
+        imgElement.replaceWith(placeholder);
+      } catch (err) {
+        console.error('Error en respaldo de imagen:', err);
+      }
+    }
+
     function getDriveCandidateUrls(driveId) {
       if (!driveId) return [];
       return [
-        'https://lh3.googleusercontent.com/d/' + driveId + '=w1200',
-        'https://drive.google.com/thumbnail?id=' + driveId + '&sz=w1200',
-        'https://drive.google.com/uc?export=view&id=' + driveId,
-        'https://lh3.googleusercontent.com/d/' + driveId
+        '[https://lh3.googleusercontent.com/d/](https://lh3.googleusercontent.com/d/)' + driveId + '=w1200',
+        '[https://drive.google.com/thumbnail?id=](https://drive.google.com/thumbnail?id=)' + driveId + '&sz=w1200',
+        '[https://drive.google.com/uc?export=view&id=](https://drive.google.com/uc?export=view&id=)' + driveId,
+        '[https://lh3.googleusercontent.com/d/](https://lh3.googleusercontent.com/d/)' + driveId
       ];
     }
 
-    // Generar un SVG ilustrativo nítido en blanco, verde y dorado cuando el navegador bloquea una foto externa
     function buildIllustrativeFallbackDataUrl(titleText, driveId) {
       const safeTitle = String(titleText || 'Colegio Bautista').replace(/[<>&"]/g, '');
-      const isLogo = /escudo/i.test(safeTitle);
-      const isFacade = /fachada/i.test(safeTitle);
       const isUniform = /uniforme|polera|modelo/i.test(safeTitle);
       const isGym = /gimnasia/i.test(safeTitle);
       const isSwim = /nataci/i.test(safeTitle);
@@ -1392,9 +1358,7 @@ Talla 2XL : 135bs</p>
 
       let badge = 'CBBB · Santa Cruz';
       let accent = '#F6B700';
-      if (isLogo) badge = 'Escudo Oficial · Prov. 1:7';
-      else if (isFacade) badge = 'Campus Tercer Anillo · CBBB';
-      else if (isUniform) badge = 'Uniforme Institucional · CBBB';
+      if (isUniform) badge = 'Uniforme Institucional · CBBB';
       else if (isGym) badge = 'Gimnasia 2026 · CBBB';
       else if (isSwim) badge = 'Natación 2026 · CBBB';
       else if (isChem) badge = 'Química 2026 · CBBB';
@@ -1402,64 +1366,45 @@ Talla 2XL : 135bs</p>
       else if (/fexpoarte/i.test(safeTitle)) badge = 'FEXPOARTE 2026 · CBBB';
 
       const svg = `
-        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
+        <svg xmlns="[http://www.w3.org/2000/svg](http://www.w3.org/2000/svg)" width="800" height="520" viewBox="0 0 800 520">
           <rect width="800" height="520" rx="24" fill="#FFFFFF"/>
           <rect x="20" y="20" width="760" height="480" rx="18" fill="#FFFFFF" stroke="#084D0B" stroke-width="3"/>
           <rect x="20" y="20" width="760" height="14" rx="7" fill="${accent}"/>
-          <rect x="230" y="68" width="340" height="36" rx="18" fill="#084D0B"/>
-          <text x="400" y="91" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">${badge}</text>
-          <circle cx="400" cy="212" r="76" fill="#FFFFFF" stroke="#084D0B" stroke-width="4"/>
-          <circle cx="400" cy="212" r="62" fill="${accent}" opacity="0.24"/>
-          <path d="M366 202 L400 170 L434 202 L422 202 L422 246 L378 246 L378 202 Z" fill="#084D0B"/>
-          <text x="400" y="332" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#084D0B" text-anchor="middle">${safeTitle.slice(0, 44)}</text>
+          <rect x="250" y="72" width="300" height="34" rx="17" fill="#084D0B"/>
+          <text x="400" y="94" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">${badge}</text>
+          <circle cx="400" cy="215" r="74" fill="#FFFFFF" stroke="#084D0B" stroke-width="4"/>
+          <circle cx="400" cy="215" r="62" fill="${accent}" opacity="0.22"/>
+          <path d="M368 205 L400 175 L432 205 L422 205 L422 246 L378 246 L378 205 Z" fill="#084D0B"/>
+          <text x="400" y="332" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#084D0B" text-anchor="middle">${safeTitle.slice(0, 44)}</text>
           <text x="400" y="370" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#374151" text-anchor="middle">Colegio Bautista Boliviano Brasileño</text>
-          <text x="400" y="402" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#18530E" text-anchor="middle">Santa Cruz de la Sierra · Bolivia</text>
+          <text x="400" y="400" font-family="Arial, sans-serif" font-size="13" fill="#18530E" text-anchor="middle">ID Drive: ${String(driveId || 'institucional').slice(0, 28)}</text>
         </svg>
       `.trim();
       return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
     }
 
-    // Sincronizar fondo de portada con la imagen o fallback SVG sin dejar iconos rotos visibles
-    function applyHeroFacadeBackground(imgEl) {
-      try {
-        const bgEl = document.getElementById('hero-facade-bg');
-        if (!bgEl || !imgEl || !imgEl.src) return;
-        const safeUrl = String(imgEl.src).replace(/"/g, '%22');
-        bgEl.style.backgroundImage = 'url("' + safeUrl + '")';
-      } catch (err) {
-        console.error('Error al actualizar fondo de portada:', err);
-      }
-    }
-
-    // Respaldo rápido en móviles/Vercel: si Google Drive falla o es bloqueado, pasa directo al SVG ilustrativo limpio
     function handleDriveImageError(imgElement, labelText) {
       try {
         if (!imgElement) return;
         const driveId = imgElement.getAttribute('data-drive-id');
         const candidates = getDriveCandidateUrls(driveId);
         const currentAttempt = parseInt(imgElement.getAttribute('data-drive-attempt') || '0', 10);
-
         if (currentAttempt < candidates.length) {
           imgElement.setAttribute('data-drive-attempt', String(currentAttempt + 1));
           imgElement.src = candidates[currentAttempt];
           return;
         }
-
-        const fallbackSvg = buildIllustrativeFallbackDataUrl(labelText || imgElement.alt, driveId);
         if (imgElement.getAttribute('data-svg-fallback') !== '1') {
           imgElement.setAttribute('data-svg-fallback', '1');
-          imgElement.onerror = null;
-          imgElement.src = fallbackSvg;
-          if (imgElement.id === 'hero-facade-img') {
-            applyHeroFacadeBackground(imgElement);
-          }
+          imgElement.src = buildIllustrativeFallbackDataUrl(labelText || imgElement.alt, driveId);
+          return;
         }
+        handleImageFallback(imgElement, labelText);
       } catch (err) {
         console.error('Error al cargar imagen de Google Drive:', err);
       }
     }
 
-    // Cambiar fotografía dentro de galerías (FEXPOARTE "SARELY" 2026 y FESTICOR 2026)
     function switchGalleryPhoto(imgId, counterId, driveId, photoNum, totalPhotos, labelText, btnEl) {
       try {
         const img = document.getElementById(imgId);
@@ -1468,11 +1413,8 @@ Talla 2XL : 135bs</p>
           img.setAttribute('data-drive-id', driveId);
           img.setAttribute('data-drive-attempt', '1');
           img.removeAttribute('data-svg-fallback');
-          img.onerror = function () {
-            handleDriveImageError(img, labelText);
-          };
           img.alt = labelText;
-          img.src = urls[0] || buildIllustrativeFallbackDataUrl(labelText, driveId);
+          img.src = urls[0] || ('[https://drive.google.com/uc?export=view&id=](https://drive.google.com/uc?export=view&id=)' + driveId);
         }
 
         const counterEl = document.getElementById(counterId);
@@ -1493,15 +1435,8 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Menú móvil y cierre de modales con tecla Escape
     document.addEventListener('DOMContentLoaded', function () {
       initIcons();
-
-      const heroImg = document.getElementById('hero-facade-img');
-      if (heroImg && !heroImg.src) {
-        heroImg.src = buildIllustrativeFallbackDataUrl('Fachada Principal · CBBB', heroImg.getAttribute('data-drive-id'));
-      }
-      applyHeroFacadeBackground(heroImg);
 
       document.querySelectorAll('img[data-drive-id]').forEach(function (img) {
         const driveId = img.getAttribute('data-drive-id');
@@ -1538,7 +1473,6 @@ Talla 2XL : 135bs</p>
       });
     });
 
-    // Alternar vista entre polera y modelo dentro de las tarjetas de uniformes
     function switchUniformView(imgId, driveId, labelText, btnEl) {
       try {
         const img = document.getElementById(imgId);
@@ -1547,11 +1481,8 @@ Talla 2XL : 135bs</p>
           img.setAttribute('data-drive-id', driveId);
           img.setAttribute('data-drive-attempt', '1');
           img.removeAttribute('data-svg-fallback');
-          img.onerror = function () {
-            handleDriveImageError(img, labelText);
-          };
           img.alt = labelText;
-          img.src = urls[0] || buildIllustrativeFallbackDataUrl(labelText, driveId);
+          img.src = urls[0] || ('[https://drive.google.com/uc?export=view&id=](https://drive.google.com/uc?export=view&id=)' + driveId);
         }
 
         if (btnEl && btnEl.parentElement) {
@@ -1567,7 +1498,6 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Colección de imágenes ampliables por grupo para navegar con anterior/siguiente
     const LIGHTBOX_GROUPS = {
       uniforms: [
         { driveId: '1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3', title: 'Imagen modelo' },
@@ -1603,7 +1533,7 @@ Talla 2XL : 135bs</p>
 
       if (driveLink) {
         driveLink.href = item.driveId
-          ? ('https://drive.google.com/file/d/' + item.driveId + '/view?usp=drivesdk')
+          ? ('[https://drive.google.com/file/d/](https://drive.google.com/file/d/)' + item.driveId + '/view?usp=drivesdk')
           : '#inicio';
       }
 
@@ -1634,7 +1564,7 @@ Talla 2XL : 135bs</p>
           lbImg.onerror = null;
           lbImg.src = fallbackSvg;
           if (statusEl) {
-            statusEl.textContent = 'Vista previa institucional mostrada (puedes abrir el archivo original en Google Drive).';
+            statusEl.textContent = 'Vista previa alternativa mostrada (puedes abrir el archivo original en Google Drive).';
             statusEl.classList.remove('hidden');
           }
         }
@@ -1717,7 +1647,6 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Actualizar indicadores inferiores de posición en móvil
     function updateDots(carouselId, dotsId) {
       try {
         const container = document.getElementById(carouselId);
@@ -1744,7 +1673,6 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Filtrar tarjetas de uniformes
     function filterUniforms(category, btnElement) {
       try {
         document.querySelectorAll('.filter-btn').forEach(function (btn) {
@@ -1771,15 +1699,13 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Construir enlace directo de WhatsApp para uniformes (+591 69089236) con talla y uniforme elegidos
     function buildWhatsappSizeUrl(uniformName, sizeLabel) {
       const cleanUniform = uniformName || 'el uniforme del Colegio Bautista Boliviano Brasileño';
       const cleanSize = sizeLabel || 'Talla 4';
       const message = 'Hola, quisiera saber si hay disponibilidad de la ' + cleanSize + ' en ' + cleanUniform + '.';
-      return 'https://wa.me/59169089236?text=' + encodeURIComponent(message);
+      return '[https://wa.me/59169089236?text=](https://wa.me/59169089236?text=)' + encodeURIComponent(message);
     }
 
-    // Sincronizar selector de talla de una tarjeta específica con su enlace de WhatsApp
     function syncCardSize(uniformName, sizeLabel, linkId) {
       try {
         const linkEl = document.getElementById(linkId);
@@ -1791,6 +1717,64 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Abrir y cerrar modal de detalles de uniforme
     function openUniformInfo(titleText) {
-      
+      try {
+        const modal = document.getElementById('info-modal');
+        const titleEl = document.getElementById('modal-title');
+        const priceEl = document.getElementById('modal-price');
+
+        if (titleEl) titleEl.textContent = titleText;
+        if (priceEl) priceEl.textContent = 'Precios por talla: Talla 4 - 8 (90bs) · Talla 10-14 (105bs) · Talla 16-M (115bs) · Talla L-XL (125bs) · Talla 2XL (135bs)';
+        if (modal) modal.classList.remove('hidden');
+        initIcons();
+      } catch (err) {
+        console.error('Error al abrir detalles:', err);
+      }
+    }
+
+    function closeUniformInfo() {
+      try {
+        const modal = document.getElementById('info-modal');
+        if (modal) modal.classList.add('hidden');
+      } catch (err) {
+        console.error('Error al cerrar detalles:', err);
+      }
+    }
+
+    function openContactModal() {
+      try {
+        const modal = document.getElementById('contact-modal');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenu) mobileMenu.classList.add('hidden');
+        if (modal) modal.classList.remove('hidden');
+        initIcons();
+      } catch (err) {
+        console.error('Error al abrir modal de contacto:', err);
+      }
+    }
+
+    function closeContactModal() {
+      try {
+        const modal = document.getElementById('contact-modal');
+        if (modal) modal.classList.add('hidden');
+      } catch (err) {
+        console.error('Error al cerrar modal de contacto:', err);
+      }
+    }
+
+    function prepareWhatsappMessage() {
+      try {
+        const input = document.getElementById('quick-query-input');
+        const status = document.getElementById('quick-query-status');
+        const text = input && input.value.trim() ? input.value.trim() : 'Consulta general · Colegio Bautista Boliviano Brasileño';
+        if (status) {
+          status.textContent = 'Mensaje listo para WhatsApp (+591 62193905): "' + text + '"';
+          status.classList.remove('hidden');
+        }
+      } catch (err) {
+        console.error('Error al preparar mensaje:', err);
+      }
+    }
+  </script>
+</body>
+</html>
