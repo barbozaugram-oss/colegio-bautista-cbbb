@@ -1,220 +1,408 @@
 <!DOCTYPE html>
-<html lang="es" class="scroll-smooth" style="color-scheme: light only;">
+<html lang="es" style="color-scheme: light only;">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light only">
   <meta name="theme-color" content="#FFFFFF">
   <title>Colegio Bautista Boliviano Brasileño | Santa Cruz de la Sierra</title>
-  <meta name="description" content="Plataforma web institucional del Colegio Bautista Boliviano Brasileño (CBBB) en Santa Cruz de la Sierra: historia, uniformes, actividades 2026, logros y contacto directo por WhatsApp.">
-  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
   <style>
     :root {
       color-scheme: light only;
-      --verde-cbbb: #14532D;
-      --verde-claro: #166534;
-      --dorado-cbbb: #D97706;
+      --verde: #14532D;
+      --verde-2: #166534;
+      --verde-suave: #ECFDF5;
+      --dorado: #D97706;
+      --dorado-suave: #FEF3C7;
+      --texto: #1F2937;
+      --muted: #4B5563;
+      --borde: #E5E7EB;
+      --fondo: #FFFFFF;
+      --fondo-alt: #F9FAFB;
     }
-    html, body {
-      background-color: #FFFFFF !important;
-      color: #1F2937 !important;
-      overflow-x: hidden;
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: #FFFFFF; color: var(--texto); }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #FFFFFF; color: var(--texto); line-height: 1.5; overflow-x: hidden; }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+
+    .contenedor { max-width: 1120px; margin: 0 auto; padding: 0 16px; }
+
+    /* Cabecera */
+    header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.96); border-bottom: 1px solid var(--borde); box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 0; }
+    .marca { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .logo-img { width: 44px; height: 44px; border-radius: 999px; object-fit: cover; border: 2px solid var(--dorado); flex-shrink: 0; background: #f3f4f6; }
+    .marca-sub { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--dorado); }
+    .marca-nom { font-size: 14px; font-weight: 800; color: var(--verde); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .nav-links { display: none; gap: 20px; align-items: center; font-size: 14px; font-weight: 600; color: var(--muted); }
+    .nav-links a:hover { color: var(--verde); }
+    .btn-pill { display: inline-block; padding: 8px 14px; border-radius: 999px; background: var(--verde); color: #fff; font-size: 12px; font-weight: 700; flex-shrink: 0; }
+    .btn-pill:hover { background: var(--verde-2); }
+
+    /* Hero */
+    .hero { padding: 28px 0 36px; background: linear-gradient(180deg, #F0FDF4 0%, #FFFFFF 100%); border-bottom: 1px solid #F3F4F6; }
+    .hero-grid { display: grid; grid-template-columns: 1fr; gap: 24px; align-items: center; }
+    .badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--dorado-suave); color: #92400E; font-size: 12px; font-weight: 700; margin-bottom: 12px; }
+    h1 { font-size: 30px; line-height: 1.15; font-weight: 900; color: var(--verde); margin-bottom: 12px; }
+    .hero-desc { font-size: 15px; color: var(--muted); margin-bottom: 18px; }
+    .acciones { display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-block; padding: 11px 18px; border-radius: 12px; font-size: 14px; font-weight: 700; cursor: pointer; border: none; }
+    .btn-verde { background: var(--verde); color: #fff; }
+    .btn-verde:hover { background: var(--verde-2); }
+    .btn-dorado { background: var(--dorado); color: #fff; }
+    .btn-borde { background: #fff; color: var(--verde); border: 1px solid var(--verde); }
+    .portada-caja { border-radius: 18px; overflow: hidden; border: 1px solid var(--borde); box-shadow: 0 8px 24px rgba(0,0,0,0.08); background: #f3f4f6; }
+    .portada-img { width: 100%; height: 240px; object-fit: cover; cursor: pointer; }
+    .pie-foto { font-size: 12px; color: #6B7280; text-align: center; margin-top: 8px; }
+
+    /* Secciones */
+    section.bloque { padding: 40px 0; border-bottom: 1px solid #F3F4F6; }
+    section.alt { background: var(--fondo-alt); }
+    section.verde-suave { background: rgba(240, 253, 244, 0.55); }
+    .kicker { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.05em; color: var(--dorado); margin-bottom: 4px; }
+    h2 { font-size: 24px; font-weight: 800; color: var(--verde); margin-bottom: 8px; }
+    .subtexto { font-size: 14px; color: var(--muted); margin-bottom: 20px; }
+
+    /* Tarjetas grid */
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    .tarjeta { background: #fff; border: 1px solid var(--borde); border-radius: 16px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); }
+    .tarjeta-cuerpo { padding: 16px; }
+    .tarjeta h3 { font-size: 17px; font-weight: 800; color: var(--verde); margin-bottom: 6px; }
+    .tarjeta p { font-size: 13px; color: var(--muted); }
+    .foto-card { width: 100%; height: 200px; object-fit: cover; cursor: pointer; background: #f3f4f6; }
+
+    /* Carrusel horizontal en celular */
+    .carrusel { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 10px; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+    .carrusel::-webkit-scrollbar { display: none; }
+    .slide { min-width: 265px; max-width: 285px; flex-shrink: 0; scroll-snap-align: start; background: #fff; border: 1px solid var(--borde); border-radius: 16px; overflow: hidden; box-shadow: 0 2px 8px rgba(0,0,0,0.04); display: flex; flex-direction: column; justify-content: space-between; }
+    .etiqueta { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--verde-suave); color: var(--verde); margin-bottom: 8px; }
+    .etiqueta-dorada { background: var(--dorado-suave); color: #92400E; }
+    .precio { font-size: 16px; font-weight: 800; color: var(--verde); margin-top: 10px; }
+    .btn-wa { display: block; text-align: center; margin-top: 12px; padding: 10px; border-radius: 11px; background: var(--verde); color: #fff; font-size: 12px; font-weight: 700; }
+    .btn-wa:hover { background: var(--verde-2); }
+
+    /* Contacto */
+    .wa-card { display: block; padding: 18px; border-radius: 16px; background: #fff; border: 1px solid var(--borde); box-shadow: 0 2px 6px rgba(0,0,0,0.03); }
+    .wa-card:hover { border-color: var(--verde); }
+    .wa-titulo { font-size: 16px; font-weight: 800; color: var(--verde); }
+    .wa-desc { font-size: 13px; color: var(--muted); margin-top: 4px; }
+    .wa-link { font-size: 12px; font-weight: 800; color: var(--dorado); margin-top: 10px; display: inline-block; }
+
+    /* Footer */
+    footer { background: #052E16; color: #DCFCE7; padding: 20px 16px; font-size: 12px; }
+    .footer-wrap { display: flex; flex-direction: column; gap: 6px; align-items: center; text-align: center; }
+
+    /* Visor modal */
+    .modal { position: fixed; inset: 0; z-index: 60; display: none; align-items: center; justify-content: center; background: rgba(0,0,0,0.85); padding: 16px; }
+    .modal.activo { display: flex; }
+    .modal-caja { background: #fff; border-radius: 16px; overflow: hidden; max-width: 720px; width: 100%; box-shadow: 0 20px 40px rgba(0,0,0,0.35); }
+    .modal-cab { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 12px 16px; border-bottom: 1px solid var(--borde); }
+    .modal-tit { font-size: 14px; font-weight: 700; color: var(--texto); }
+    .modal-cerrar { padding: 6px 12px; border-radius: 8px; border: 1px solid var(--borde); background: #f3f4f6; font-size: 12px; font-weight: 700; cursor: pointer; }
+    .modal-img-wrap { background: #111827; display: flex; justify-content: center; align-items: center; max-height: 75vh; }
+    .modal-img { max-height: 75vh; width: auto; object-fit: contain; }
+
+    @media (min-width: 640px) {
+      h1 { font-size: 38px; }
+      .portada-img { height: 300px; }
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-4 { grid-template-columns: repeat(2, 1fr); }
+      .footer-wrap { flex-direction: row; justify-content: space-between; text-align: left; }
     }
-    .no-scrollbar::-webkit-scrollbar { display: none; }
-    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    @media (min-width: 768px) {
+      .nav-links { display: flex; }
+      .btn-pill.solo-movil { display: none; }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+      .grid-4 { grid-template-columns: repeat(4, 1fr); }
+    }
+    @media (min-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr 1fr; }
+      h1 { font-size: 44px; }
+    }
   </style>
 </head>
-<body class="bg-white text-gray-800 antialiased selection:bg-green-100 selection:text-green-900">
+<body>
 
-  <!-- Barra superior institucional -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-200 shadow-sm">
-    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
-      <a href="#inicio" class="flex items-center gap-3 min-w-0">
-        <img
-          src="[https://lh3.googleusercontent.com/d/1VUAn3rW2oxy4Ol92y2XuoG2OtVp1qDLF](https://lh3.googleusercontent.com/d/1VUAn3rW2oxy4Ol92y2XuoG2OtVp1qDLF)"
-          alt="Logo Colegio Bautista Boliviano Brasileño"
-          data-fallback="[https://lh3.googleusercontent.com/d/19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ](https://lh3.googleusercontent.com/d/19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ)"
-          class="w-11 h-11 rounded-full object-cover border-2 border-amber-500 shrink-0 bg-white"
-          onerror="if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
-        >
-        <div class="truncate">
-          <p class="text-xs font-bold uppercase tracking-wider text-amber-600">C.B.B.B. · Santa Cruz</p>
-          <p class="text-sm sm:text-base font-extrabold text-green-900 truncate">Colegio Bautista Boliviano Brasileño</p>
+  <header>
+    <div class="contenedor nav-wrap">
+      <a href="#inicio" class="marca">
+        <img src="[https://drive.google.com/uc?export=view&id=1VUAn3rW2oxy4Ol92y2XuoG2OtVp1qDLF](https://drive.google.com/uc?export=view&id=1VUAn3rW2oxy4Ol92y2XuoG2OtVp1qDLF)" alt="Logo C.B.B.B." class="logo-img" onclick="event.preventDefault(); abrirVisor(this.src, this.alt)">
+        <div>
+          <div class="marca-sub">C.B.B.B. · Santa Cruz</div>
+          <div class="marca-nom">Colegio Bautista Boliviano Brasileño</div>
         </div>
       </a>
 
-      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-gray-700">
-        <a href="#historia" class="hover:text-green-800 transition">Historia</a>
-        <a href="#uniformes" class="hover:text-green-800 transition">Uniformes</a>
-        <a href="#actividades" class="hover:text-green-800 transition">Actividades 2026</a>
-        <a href="#logros" class="hover:text-green-800 transition">Logros</a>
-        <a href="#contacto" class="px-4 py-2 rounded-full bg-green-800 text-white hover:bg-green-900 transition">WhatsApp</a>
+      <nav class="nav-links">
+        <a href="#historia">Historia</a>
+        <a href="#uniformes">Uniformes</a>
+        <a href="#actividades">Actividades 2026</a>
+        <a href="#logros">Logros</a>
+        <a href="#contacto" class="btn-pill">WhatsApp</a>
       </nav>
 
-      <a href="#contacto" class="md:hidden px-3 py-1.5 rounded-full bg-green-800 text-white text-xs font-bold shrink-0">
-        Contacto
-      </a>
+      <a href="#contacto" class="btn-pill solo-movil">Contacto</a>
     </div>
   </header>
 
-  <!-- Portada / Hero -->
-  <section id="inicio" class="relative bg-gradient-to-b from-green-50 via-white to-white border-b border-gray-100">
-    <div class="max-w-6xl mx-auto px-4 py-8 sm:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      <div class="lg:col-span-6 space-y-4">
-        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-300">
-          Educación con valores · Santa Cruz de la Sierra
-        </span>
-        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-green-950 leading-tight">
-          Colegio Bautista Boliviano Brasileño
-        </h1>
-        <p class="text-gray-600 text-base leading-relaxed">
-          Formación integral, excelencia académica, deporte, música y vida comunitaria en Los Tureres, Santa Cruz de la Sierra. Consulta uniformes, actividades 2026, logros estudiantiles y comunícate directo con nuestras áreas.
-        </p>
-        <div class="flex flex-wrap gap-3 pt-2">
-          <a href="#uniformes" class="px-5 py-3 rounded-xl bg-green-800 text-white font-bold text-sm hover:bg-green-900 transition shadow-sm">
-            Ver Uniformes
-          </a>
-          <a href="#logros" class="px-5 py-3 rounded-xl bg-amber-500 text-white font-bold text-sm hover:bg-amber-600 transition shadow-sm">
-            Logros 2026
-          </a>
-          <a href="#contacto" class="px-5 py-3 rounded-xl bg-white text-green-900 border border-green-800 font-bold text-sm hover:bg-green-50 transition">
-            Canales de WhatsApp
-          </a>
-        </div>
-      </div>
-
-      <div class="lg:col-span-6">
-        <div class="rounded-2xl overflow-hidden border border-gray-200 shadow-md bg-gray-100 aspect-[16/10]">
-          <img
-            src="[https://lh3.googleusercontent.com/d/1gqH6Q3YxHhcTy6DuvVn6DC2VoSykUaP8](https://lh3.googleusercontent.com/d/1gqH6Q3YxHhcTy6DuvVn6DC2VoSykUaP8)"
-            alt="Fachada del Colegio Bautista Boliviano Brasileño"
-            data-fallback="[https://lh3.googleusercontent.com/d/1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy](https://lh3.googleusercontent.com/d/1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy)"
-            class="w-full h-full object-cover cursor-pointer"
-            onclick="abrirVisor(this.src, this.alt)"
-            onerror="if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
-          >
-        </div>
-        <p class="text-xs text-gray-500 mt-2 text-center">Toca la imagen para ampliarla · Campus y comunidad C.B.B.B.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Nuestra Historia -->
-  <section id="historia" class="py-12 max-w-6xl mx-auto px-4 border-b border-gray-100">
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+  <section id="inicio" class="hero">
+    <div class="contenedor hero-grid">
       <div>
-        <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Identidad Institucional</p>
-        <h2 class="text-2xl sm:text-3xl font-extrabold text-green-950">Nuestra Historia y Niveles</h2>
+        <span class="badge">Educación con valores · Santa Cruz de la Sierra</span>
+        <h1>Colegio Bautista Boliviano Brasileño</h1>
+        <p class="hero-desc">
+          Formación integral, excelencia académica, deporte, música y vida comunitaria en Los Tureres, Santa Cruz de la Sierra. Revisa nuestros uniformes, actividades 2026, logros estudiantiles y comunícate directo con nuestras áreas.
+        </p>
+        <div class="acciones">
+          <a href="#uniformes" class="btn btn-verde">Ver Uniformes</a>
+          <a href="#logros" class="btn btn-dorado">Logros 2026</a>
+          <a href="#contacto" class="btn btn-borde">Canales de WhatsApp</a>
+        </div>
       </div>
-      <p class="text-sm text-gray-600 max-w-xl">
-        Comprometidos con el crecimiento académico, humano y espiritual de nuestros estudiantes desde los primeros pasos en el nivel inicial.
-      </p>
-    </div>
 
-    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      <article class="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
-        <img
-          src="[https://lh3.googleusercontent.com/d/1T2JFcbK6FA8aMra1KM05-NAbVfwEA4-j](https://lh3.googleusercontent.com/d/1T2JFcbK6FA8aMra1KM05-NAbVfwEA4-j)"
-          alt="Fachada del Nivel Inicial / Kinder"
-          class="w-full h-48 object-cover cursor-pointer"
-          onclick="abrirVisor(this.src, this.alt)"
-        >
-        <div class="p-4">
-          <h3 class="font-bold text-lg text-green-900">Nivel Inicial</h3>
-          <p class="text-sm text-gray-600 mt-1">Espacios seguros, cercanos y estimulantes para el aprendizaje temprano y la convivencia.</p>
+      <div>
+        <div class="portada-caja">
+          <img src="[https://drive.google.com/uc?export=view&id=1gqH6Q3YxHhcTy6DuvVn6DC2VoSykUaP8](https://drive.google.com/uc?export=view&id=1gqH6Q3YxHhcTy6DuvVn6DC2VoSykUaP8)" alt="Fachada del Colegio Bautista Boliviano Brasileño" class="portada-img" onclick="abrirVisor(this.src, this.alt)">
         </div>
-      </article>
-
-      <article class="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
-        <img
-          src="[https://lh3.googleusercontent.com/d/1Yi9SlIqLrSHLR_NTHXgMoWhPjsND_SoY](https://lh3.googleusercontent.com/d/1Yi9SlIqLrSHLR_NTHXgMoWhPjsND_SoY)"
-          alt="Estudiantes del Nivel Inicial en actividad"
-          class="w-full h-48 object-cover cursor-pointer"
-          onclick="abrirVisor(this.src, this.alt)"
-        >
-        <div class="p-4">
-          <h3 class="font-bold text-lg text-green-900">Formación Integral</h3>
-          <p class="text-sm text-gray-600 mt-1">Acompañamiento cercano que une disciplina, respeto, creatividad y excelencia escolar.</p>
-        </div>
-      </article>
-
-      <article class="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
-        <img
-          src="[https://lh3.googleusercontent.com/d/1-9M48wxYtUfKI6owmY6NibcT1nURzL-g](https://lh3.googleusercontent.com/d/1-9M48wxYtUfKI6owmY6NibcT1nURzL-g)"
-          alt="Plantel docente del Colegio Bautista Boliviano Brasileño"
-          class="w-full h-48 object-cover cursor-pointer"
-          onclick="abrirVisor(this.src, this.alt)"
-        >
-        <div class="p-4">
-          <h3 class="font-bold text-lg text-green-900">Plantel Docente</h3>
-          <p class="text-sm text-gray-600 mt-1">Educadores dedicados a orientar a cada alumno y fortalecer el vínculo con las familias.</p>
-        </div>
-      </article>
+        <p class="pie-foto">Toca la imagen para ampliarla · Campus y comunidad C.B.B.B.</p>
+      </div>
     </div>
   </section>
 
-  <!-- Catálogo de Uniformes (Carrusel horizontal deslizable) -->
-  <section id="uniformes" class="py-12 bg-gray-50/70 border-b border-gray-200">
-    <div class="max-w-6xl mx-auto px-4">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
-        <div>
-          <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Catálogo Escolar</p>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-green-950">Uniformes Institucionales</h2>
-        </div>
-        <p class="text-xs sm:text-sm text-gray-500">Desliza horizontalmente en el celular para ver todos los modelos · Toca para ampliar</p>
+  <section id="historia" class="bloque">
+    <div class="contenedor">
+      <div class="kicker">Identidad Institucional</div>
+      <h2>Nuestra Historia y Niveles</h2>
+      <p class="subtexto">Acompañamos el crecimiento de nuestros estudiantes desde el nivel inicial con valores, cercanía y compromiso educativo.</p>
+
+      <div class="grid-3">
+        <article class="tarjeta">
+          <img src="[https://drive.google.com/uc?export=view&id=1T2JFcbK6FA8aMra1KM05-NAbVfwEA4-j](https://drive.google.com/uc?export=view&id=1T2JFcbK6FA8aMra1KM05-NAbVfwEA4-j)" alt="Fachada Nivel Inicial" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>Nivel Inicial</h3>
+            <p>Espacios seguros, acogedores y pensados para los primeros aprendizajes y la convivencia escolar.</p>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img src="[https://drive.google.com/uc?export=view&id=1Yi9SlIqLrSHLR_NTHXgMoWhPjsND_SoY](https://drive.google.com/uc?export=view&id=1Yi9SlIqLrSHLR_NTHXgMoWhPjsND_SoY)" alt="Estudiantes del Nivel Inicial" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>Formación Integral</h3>
+            <p>Educación que une formación académica, principios y participación activa de las familias.</p>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img src="[https://drive.google.com/uc?export=view&id=1-9M48wxYtUfKI6owmY6NibcT1nURzL-g](https://drive.google.com/uc?export=view&id=1-9M48wxYtUfKI6owmY6NibcT1nURzL-g)" alt="Plantel Docente C.B.B.B." class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>Plantel Docente</h3>
+            <p>Maestros dedicados a orientar, motivar y acompañar el progreso de cada alumno.</p>
+          </div>
+        </article>
       </div>
+    </div>
+  </section>
 
-      <div class="flex gap-4 overflow-x-auto no-scrollbar pb-3 snap-x snap-mandatory">
-        <!-- Uniforme 1 -->
-        <div class="min-w-[260px] sm:min-w-[290px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden shrink-0 flex flex-col justify-between">
+  <section id="uniformes" class="bloque alt">
+    <div class="contenedor">
+      <div class="kicker">Catálogo Escolar</div>
+      <h2>Uniformes Institucionales</h2>
+      <p class="subtexto">Desliza hacia los lados en el celular para ver los modelos · Toca cualquier foto para ampliar.</p>
+
+      <div class="carrusel">
+        <div class="slide">
           <div>
-            <img
-              src="[https://lh3.googleusercontent.com/d/1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3](https://lh3.googleusercontent.com/d/1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3)"
-              alt="Uniforme Institucional C.B.B.B."
-              class="w-full h-52 object-cover cursor-pointer"
-              onclick="abrirVisor(this.src, this.alt)"
-            >
-            <div class="p-4">
-              <span class="text-xs font-bold text-green-800 bg-green-50 px-2.5 py-0.5 rounded-full">Oficial</span>
-              <h3 class="font-bold text-base text-gray-900 mt-2">Uniforme Regular C.B.B.B.</h3>
-              <p class="text-xs text-gray-600 mt-1">Presentación institucional para clases regulares y actos oficiales.</p>
-              <p class="text-lg font-extrabold text-green-900 mt-3">Consultar precio <span class="text-xs font-normal text-gray-500">(Bs)</span></p>
+            <img src="[https://drive.google.com/uc?export=view&id=1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3](https://drive.google.com/uc?export=view&id=1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3)" alt="Uniforme Regular C.B.B.B." class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+            <div class="tarjeta-cuerpo">
+              <span class="etiqueta">Oficial</span>
+              <h3>Uniforme Regular C.B.B.B.</h3>
+              <p>Presentación institucional para clases regulares y actos del colegio.</p>
+              <div class="precio">Consultar precio (Bs)</div>
             </div>
           </div>
-          <div class="px-4 pb-4">
-            <a href="[https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Regular%20del%20Colegio%20Bautista](https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Regular%20del%20Colegio%20Bautista)." target="_blank" rel="noopener" class="block text-center w-full py-2.5 rounded-xl bg-green-800 text-white text-xs font-bold hover:bg-green-900 transition">
-              Consultar por WhatsApp
-            </a>
+          <div class="tarjeta-cuerpo" style="padding-top: 0;">
+            <a href="[https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20Uniforme%20Regular](https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20Uniforme%20Regular)." target="_blank" rel="noopener" class="btn-wa">Consultar por WhatsApp</a>
           </div>
         </div>
 
-        <!-- Uniforme 2 -->
-        <div class="min-w-[260px] sm:min-w-[290px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden shrink-0 flex flex-col justify-between">
+        <div class="slide">
           <div>
-            <img
-              src="[https://lh3.googleusercontent.com/d/1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe](https://lh3.googleusercontent.com/d/1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe)"
-              alt="Uniforme Blanco C.B.B.B."
-              class="w-full h-52 object-cover cursor-pointer"
-              onclick="abrirVisor(this.src, this.alt)"
-            >
-            <div class="p-4">
-              <span class="text-xs font-bold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full">Gala / Especial</span>
-              <h3 class="font-bold text-base text-gray-900 mt-2">Uniforme Blanco</h3>
-              <p class="text-xs text-gray-600 mt-1">Modelo blanco institucional para actividades y fechas especiales.</p>
-              <p class="text-lg font-extrabold text-green-900 mt-3">Consultar precio <span class="text-xs font-normal text-gray-500">(Bs)</span></p>
+            <img src="[https://drive.google.com/uc?export=view&id=1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe](https://drive.google.com/uc?export=view&id=1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe)" alt="Uniforme Blanco C.B.B.B." class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+            <div class="tarjeta-cuerpo">
+              <span class="etiqueta etiqueta-dorada">Especial</span>
+              <h3>Uniforme Blanco</h3>
+              <p>Modelo blanco institucional para actividades y fechas especiales.</p>
+              <div class="precio">Consultar precio (Bs)</div>
             </div>
           </div>
-          <div class="px-4 pb-4">
-            <a href="[https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Blanco%20del%20Colegio%20Bautista](https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Blanco%20del%20Colegio%20Bautista)." target="_blank" rel="noopener" class="block text-center w-full py-2.5 rounded-xl bg-green-800 text-white text-xs font-bold hover:bg-green-900 transition">
-              Consultar por WhatsApp
-            </a>
+          <div class="tarjeta-cuerpo" style="padding-top: 0;">
+            <a href="[https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20Uniforme%20Blanco](https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20Uniforme%20Blanco)." target="_blank" rel="noopener" class="btn-wa">Consultar por WhatsApp</a>
           </div>
         </div>
 
-        <!-- Uniforme 3 -->
-        <div class="min-w-[260px] sm:min-w-[290px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden shrink-0 flex flex-col justify-between">
+        <div class="slide">
           <div>
-            <img
-              src="[https://lh3.googleusercontent.com/d/1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF](https://lh3.googleusercontent.com/d/1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF)"
-              alt="Uniforme Deportivo / Física C.B.B.B."
-              class="w-full h-52 object-cover cursor-pointer"
+            <img src="[https://drive.google.com/uc?export=view&id=1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF](https://drive.google.com/uc?export=view&id=1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF)" alt="Uniforme Deportivo / Física" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+            <div class="tarjeta-cuerpo">
+              <span class="etiqueta">Educación Física</span>
+              <h3>Uniforme Deportivo</h3>
+              <p>Pensado para educación física, deporte y actividades al aire libre.</p>
+              <div class="precio">Consultar precio (Bs)</div>
+            </div>
+          </div>
+          <div class="tarjeta-cuerpo" style="padding-top: 0;">
+            <a href="[https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20Uniforme%20Deportivo](https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20Uniforme%20Deportivo)." target="_blank" rel="noopener" class="btn-wa">Consultar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="actividades" class="bloque">
+    <div class="contenedor">
+      <div class="kicker">Agenda Escolar</div>
+      <h2>Actividades 2026</h2>
+      <p class="subtexto">Momentos especiales que unen a nuestra comunidad educativa durante la gestión 2026.</p>
+
+      <div class="grid-2">
+        <article class="tarjeta">
+          <img src="[https://drive.google.com/uc?export=view&id=1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN](https://drive.google.com/uc?export=view&id=1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN)" alt="Día de la Familia 2026" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <span class="etiqueta">Encuentro Familiar</span>
+            <h3>Día de la Familia 2026</h3>
+            <p>Jornada de encuentro, recreación y compañerismo entre familias, estudiantes y docentes.</p>
+          </div>
+        </article>
+
+        <article class="tarjeta">
+          <img src="[https://drive.google.com/uc?export=view&id=1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3](https://drive.google.com/uc?export=view&id=1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3)" alt="Noche de Campeones 2026" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <span class="etiqueta etiqueta-dorada">Reconocimiento</span>
+            <h3>Noche de Campeones 2026</h3>
+            <p>Celebración de los logros estudiantiles y homenaje al trabajo de nuestros docentes.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="logros" class="bloque verde-suave">
+    <div class="contenedor">
+      <div class="kicker">Orgullo C.B.B.B.</div>
+      <h2>Logros Destacados</h2>
+      <p class="subtexto">Resultados en música, deporte, ciencias y exposiciones estudiantiles.</p>
+
+      <div class="carrusel">
+        <div class="slide">
+          <img src="[https://drive.google.com/uc?export=view&id=1xlBVolEXsWjygZzy-YzM7O_mOXiLVZaz](https://drive.google.com/uc?export=view&id=1xlBVolEXsWjygZzy-YzM7O_mOXiLVZaz)" alt="1er Lugar FESTICOR 2026 - Coro Juvenil" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>Coro Campeón · FESTICOR 2026</h3>
+            <p>1.er Lugar en Encuentro de Coros Escolares (25 de noviembre de 2026).</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="[https://drive.google.com/uc?export=view&id=1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF](https://drive.google.com/uc?export=view&id=1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF)" alt="Campeona de Gimnasia" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>Gimnasia</h3>
+            <p>Destacada participación y medallas en competencias de gimnasia.</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="[https://drive.google.com/uc?export=view&id=1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1](https://drive.google.com/uc?export=view&id=1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1)" alt="Campeona de Natación" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>Natación</h3>
+            <p>Excelente desempeño deportivo en pruebas de natación.</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="[https://drive.google.com/uc?export=view&id=1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA](https://drive.google.com/uc?export=view&id=1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA)" alt="Campeones en Química" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>Ciencias y Química</h3>
+            <p>Reconocimientos académicos y talento científico de nuestros alumnos.</p>
+          </div>
+        </div>
+
+        <div class="slide">
+          <img src="[https://drive.google.com/uc?export=view&id=126uHfey2DXp3j2z2EG33UipV9x_0XvB-](https://drive.google.com/uc?export=view&id=126uHfey2DXp3j2z2EG33UipV9x_0XvB-)" alt="FEXPO Estudiantil" class="foto-card" onclick="abrirVisor(this.src, this.alt)">
+          <div class="tarjeta-cuerpo">
+            <h3>FEXPO Estudiantil</h3>
+            <p>Proyectos y presentaciones de nuestros estudiantes en feria escolar.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="bloque">
+    <div class="contenedor">
+      <div class="kicker">Atención a Familias</div>
+      <h2>Contacto Directo por WhatsApp</h2>
+      <p class="subtexto">Los Tureres, Santa Cruz de la Sierra · Teléfono: 3 3425034</p>
+
+      <div class="grid-4">
+        <a href="[https://wa.me/59133425034?text=Hola%20Secretar%C3%ADa%2C%20quisiera%20informaci%C3%B3n%20del%20Colegio%20Bautista](https://wa.me/59133425034?text=Hola%20Secretar%C3%ADa%2C%20quisiera%20informaci%C3%B3n%20del%20Colegio%20Bautista)." target="_blank" rel="noopener" class="wa-card">
+          <div class="wa-titulo">Secretaría</div>
+          <div class="wa-desc">Inscripciones, documentos y consultas generales.</div>
+          <span class="wa-link">Escribir por WhatsApp →</span>
+        </a>
+
+        <a href="[https://wa.me/59133425034?text=Hola%20Administraci%C3%B3n%2C%20quisiera%20consultar%20sobre%20pagos%20y%20uniformes](https://wa.me/59133425034?text=Hola%20Administraci%C3%B3n%2C%20quisiera%20consultar%20sobre%20pagos%20y%20uniformes)." target="_blank" rel="noopener" class="wa-card">
+          <div class="wa-titulo">Administración</div>
+          <div class="wa-desc">Pensiones, aranceles y uniformes escolares.</div>
+          <span class="wa-link">Escribir por WhatsApp →</span>
+        </a>
+
+        <a href="[https://wa.me/59133425034?text=Hola%20Enfermer%C3%ADa%2C%20quisiera%20comunicarme%20con%20el%20%C3%A1rea%20de%20salud](https://wa.me/59133425034?text=Hola%20Enfermer%C3%ADa%2C%20quisiera%20comunicarme%20con%20el%20%C3%A1rea%20de%20salud)." target="_blank" rel="noopener" class="wa-card">
+          <div class="wa-titulo">Enfermería</div>
+          <div class="wa-desc">Atención y cuidado de salud estudiantil.</div>
+          <span class="wa-link">Escribir por WhatsApp →</span>
+        </a>
+
+        <a href="[https://wa.me/59133425034?text=Hola%20Porter%C3%ADa%2C%20quisiera%20consultar%20horarios%20e%20ingreso](https://wa.me/59133425034?text=Hola%20Porter%C3%ADa%2C%20quisiera%20consultar%20horarios%20e%20ingreso)." target="_blank" rel="noopener" class="wa-card">
+          <div class="wa-titulo">Portería</div>
+          <div class="wa-desc">Ingreso, retiro de estudiantes y horarios.</div>
+          <span class="wa-link">Escribir por WhatsApp →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="contenedor footer-wrap">
+      <div>Colegio Bautista Boliviano Brasileño · Santa Cruz de la Sierra, Bolivia</div>
+      <div>Los Tureres · Tel. 3 3425034</div>
+    </div>
+  </footer>
+
+  <div id="visorModal" class="modal" onclick="cerrarVisor()">
+    <div class="modal-caja" onclick="event.stopPropagation()">
+      <div class="modal-cab">
+        <div id="visorTitulo" class="modal-tit"></div>
+        <button type="button" class="modal-cerrar" onclick="cerrarVisor()">Cerrar</button>
+      </div>
+      <div class="modal-img-wrap">
+        <img id="visorImagen" src="" alt="" class="modal-img">
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function abrirVisor(src, titulo) {
+      document.getElementById("visorImagen").src = src;
+      document.getElementById("visorImagen").alt = titulo || "";
+      document.getElementById("visorTitulo").textContent = titulo || "Vista previa";
+      document.getElementById("visorModal").classList.add("activo");
+    }
+    function cerrarVisor() {
+      document.getElementById("visorModal").classList.remove("activo");
+    }
+  </script>
+</body>
+</html>
