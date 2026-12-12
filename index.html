@@ -5,1791 +5,216 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="color-scheme" content="light only">
   <meta name="theme-color" content="#FFFFFF">
-  <title>Colegio Bautista Boliviano Brasileño | Santa Cruz - Bolivia</title>
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <!-- Tipografías institucionales -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <!-- Iconos Lucide -->
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            serif: ['"Playfair Display"', 'serif'],
-          },
-          colors: {
-            inst: {
-              white: '#FFFFFF',
-              green: '#084D0B',
-              moss: '#094B05',
-              forest: '#18530E',
-              gold: '#F6B700',
-              goldBright: '#F7B801',
-              ink: '#1F2937',
-              muted: '#374151'
-            }
-          }
-        }
-      }
-    }
-  </script>
+  <title>Colegio Bautista Boliviano Brasileño | Santa Cruz de la Sierra</title>
+  <meta name="description" content="Plataforma web institucional del Colegio Bautista Boliviano Brasileño (CBBB) en Santa Cruz de la Sierra: historia, uniformes, actividades 2026, logros y contacto directo por WhatsApp.">
+  <script src="[https://cdn.tailwindcss.com](https://cdn.tailwindcss.com)"></script>
   <style>
-    /* Forzar modo claro puro (#FFFFFF) en todos los dispositivos y orientaciones */
     :root {
-      color-scheme: light only !important;
-      supported-color-schemes: light !important;
+      color-scheme: light only;
+      --verde-cbbb: #14532D;
+      --verde-claro: #166534;
+      --dorado-cbbb: #D97706;
     }
     html, body {
       background-color: #FFFFFF !important;
       color: #1F2937 !important;
-      color-scheme: light only !important;
       overflow-x: hidden;
     }
-    .force-white {
-      background-color: #FFFFFF !important;
-    }
-    .hero-facade {
-      background-size: cover;
-      background-position: center;
-      filter: contrast(1.04) saturate(1.03);
-    }
-    /* Evitar transformaciones a mayúsculas automáticas en títulos de tarjetas */
-    .card-title-exact {
-      text-transform: none !important;
-      font-variant-caps: normal !important;
-    }
-    /* Carrusel horizontal táctil con desplazamiento suave y sin barras visibles */
-    .h-carousel {
-      display: flex;
-      overflow-x: auto;
-      scroll-snap-type: x mandatory;
-      scroll-behavior: smooth;
-      -webkit-overflow-scrolling: touch;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
-    }
-    .h-carousel::-webkit-scrollbar {
-      display: none;
-    }
-    .h-slide {
-      scroll-snap-align: start;
-      flex-shrink: 0;
-    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
-<body class="force-white bg-white text-inst-ink font-sans antialiased" style="background-color: #FFFFFF !important; color-scheme: light only;">
+<body class="bg-white text-gray-800 antialiased selection:bg-green-100 selection:text-green-900">
 
-  <!-- Encabezado principal sobre fondo blanco puro -->
-  <header class="sticky top-0 z-40 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 force-white bg-white" style="background-color: #FFFFFF !important;">
-      <div class="flex justify-between items-center h-20">
-        <!-- Escudo institucional -->
-        <a href="#inicio" class="flex items-center gap-3.5 group">
-          <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-xl force-white bg-white border border-[#084D0B]/20 p-1 flex items-center justify-center shrink-0">
-            <img
-              id="school-logo-img"
-              src="https://drive.google.com/uc?export=view&id=19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ"
-              data-drive-id="19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ"
-              alt="Escudo Colegio Bautista Boliviano Brasileño"
-              class="w-full h-full object-contain"
-              onerror="handleDriveImageError(this, 'Escudo CBBB · Prov. 1:7')"
-            >
-          </div>
-          <div>
-            <span class="block text-sm sm:text-base font-extrabold text-inst-green tracking-tight leading-tight">
-              Colegio Bautista
-            </span>
-            <span class="block text-[11px] sm:text-xs font-bold text-inst-forest tracking-wider">
-              Boliviano Brasileño
-            </span>
-          </div>
-        </a>
-
-        <!-- Navegación en escritorio -->
-        <nav class="hidden lg:flex items-center space-x-6 text-sm font-semibold text-inst-muted">
-          <a href="#inicio" class="hover:text-inst-green transition py-1">Inicio</a>
-          <a href="#historia" class="hover:text-inst-green transition py-1">Historia</a>
-          <a href="#uniformes" class="hover:text-inst-green transition py-1">Uniformes</a>
-          <a href="#actividades-2026" class="hover:text-inst-green transition py-1">Actividades 2026</a>
-          <a href="#logros-2026" class="hover:text-inst-green transition py-1">Logros 2026</a>
-          <a href="#contactos" class="hover:text-inst-green transition py-1">Contactos</a>
-        </nav>
-
-        <!-- Acceso rápido a consulta / WhatsApp -->
-        <div class="hidden sm:flex items-center">
-          <a
-            href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="bg-inst-green hover:bg-inst-moss text-white text-sm font-bold px-5 py-2.5 rounded-xl transition inline-flex items-center gap-2"
-          >
-            <i data-lucide="message-circle" class="w-4 h-4 text-inst-goldBright"></i>
-            WhatsApp
-          </a>
-        </div>
-
-        <!-- Botón menú móvil -->
-        <button
-          id="mobile-menu-btn"
-          type="button"
-          aria-label="Abrir menú de navegación"
-          class="lg:hidden p-2.5 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green transition"
-          style="background-color: #FFFFFF !important;"
+  <!-- Barra superior institucional -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-gray-200 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+      <a href="#inicio" class="flex items-center gap-3 min-w-0">
+        <img
+          src="[https://lh3.googleusercontent.com/d/1VUAn3rW2oxy4Ol92y2XuoG2OtVp1qDLF](https://lh3.googleusercontent.com/d/1VUAn3rW2oxy4Ol92y2XuoG2OtVp1qDLF)"
+          alt="Logo Colegio Bautista Boliviano Brasileño"
+          data-fallback="[https://lh3.googleusercontent.com/d/19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ](https://lh3.googleusercontent.com/d/19HgQ0ZA3pB9TEga594CbcKLWMxkC2TBQ)"
+          class="w-11 h-11 rounded-full object-cover border-2 border-amber-500 shrink-0 bg-white"
+          onerror="if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
         >
-          <i data-lucide="menu" class="w-6 h-6"></i>
-        </button>
-      </div>
-    </div>
+        <div class="truncate">
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-600">C.B.B.B. · Santa Cruz</p>
+          <p class="text-sm sm:text-base font-extrabold text-green-900 truncate">Colegio Bautista Boliviano Brasileño</p>
+        </div>
+      </a>
 
-    <!-- Menú móvil desplegable -->
-    <div id="mobile-menu" class="hidden lg:hidden force-white bg-white border-t border-[#084D0B]/20 px-4 py-4 space-y-1" style="background-color: #FFFFFF !important;">
-      <a href="#inicio" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Inicio</a>
-      <a href="#historia" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Historia</a>
-      <a href="#uniformes" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Uniformes</a>
-      <a href="#actividades-2026" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Actividades 2026</a>
-      <a href="#logros-2026" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Logros 2026</a>
-      <a href="#contactos" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-inst-ink hover:text-inst-green hover:border-[#084D0B]/20 border border-transparent">Contactos</a>
-      <a
-        href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="w-full mt-2 bg-inst-green hover:bg-inst-moss text-white text-sm font-bold px-4 py-2.5 rounded-xl transition inline-flex items-center justify-center gap-2"
-      >
-        <i data-lucide="message-circle" class="w-4 h-4 text-inst-goldBright"></i>
-        WhatsApp · +591 62193905
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-gray-700">
+        <a href="#historia" class="hover:text-green-800 transition">Historia</a>
+        <a href="#uniformes" class="hover:text-green-800 transition">Uniformes</a>
+        <a href="#actividades" class="hover:text-green-800 transition">Actividades 2026</a>
+        <a href="#logros" class="hover:text-green-800 transition">Logros</a>
+        <a href="#contacto" class="px-4 py-2 rounded-full bg-green-800 text-white hover:bg-green-900 transition">WhatsApp</a>
+      </nav>
+
+      <a href="#contacto" class="md:hidden px-3 py-1.5 rounded-full bg-green-800 text-white text-xs font-bold shrink-0">
+        Contacto
       </a>
     </div>
   </header>
 
-  <!-- Apartado pequeño exclusivo para celular con enlace directo a WhatsApp (+591 62193905) -->
-  <div id="celular-whatsapp" class="sm:hidden force-white bg-white border-b border-[#084D0B]/20 px-4 py-2" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2">
-      <a
-        href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20comunicarme%20por%20WhatsApp%20con%20el%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
-        target="_blank"
-        rel="noopener noreferrer"
-        class="w-full force-white bg-white hover:border-inst-moss border border-inst-green rounded-xl px-3.5 py-2 flex items-center justify-between text-xs font-extrabold text-inst-green transition"
-        style="background-color: #FFFFFF !important;"
-      >
-        <span class="inline-flex items-center gap-2">
-          <span class="w-2 h-2 rounded-full bg-inst-goldBright"></span>
-          <span>WhatsApp</span>
+  <!-- Portada / Hero -->
+  <section id="inicio" class="relative bg-gradient-to-b from-green-50 via-white to-white border-b border-gray-100">
+    <div class="max-w-6xl mx-auto px-4 py-8 sm:py-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+      <div class="lg:col-span-6 space-y-4">
+        <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800 border border-amber-300">
+          Educación con valores · Santa Cruz de la Sierra
         </span>
-        <span class="inline-flex items-center gap-1 text-inst-forest">
-          <span>+591 62193905</span>
-          <i data-lucide="message-circle" class="w-3.5 h-3.5 text-inst-green"></i>
-        </span>
-      </a>
-    </div>
-  </div>
-
-  <!-- Portada con fachada principal clara -->
-  <section id="inicio" class="relative force-white bg-white border-b border-[#084D0B]/20 overflow-hidden" style="background-color: #FFFFFF !important;">
-    <!-- Contenedor de fondo limpio sin texto alt roto -->
-    <div
-      id="hero-facade-bg"
-      aria-hidden="true"
-      class="hero-facade absolute inset-0 w-full h-full opacity-25 pointer-events-none"
-    ></div>
-    <img
-      id="hero-facade-img"
-      src="https://drive.google.com/uc?export=view&id=1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy"
-      data-drive-id="1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy"
-      alt=""
-      aria-hidden="true"
-      onload="applyHeroFacadeBackground(this)"
-      onerror="handleDriveImageError(this, 'Fachada Principal · CBBB')"
-      class="hidden pointer-events-none"
-    >
-
-    <!-- Velo blanco suave para conservar claridad de la fachada -->
-    <div class="absolute inset-0 bg-white/55 pointer-events-none"></div>
-
-    <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-24 text-center">
-      <div class="inline-flex items-center gap-2 force-white bg-white border border-inst-goldBright px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-extrabold tracking-wide text-inst-green mb-4 sm:mb-6" style="background-color: #FFFFFF !important;">
-        <span class="w-2.5 h-2.5 rounded-full bg-inst-goldBright"></span>
-        Santa Cruz de la Sierra · 65+ Años de Trayectoria
-      </div>
-
-      <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-inst-green tracking-tight leading-tight mb-4 sm:mb-6">
-        Colegio Bautista Boliviano Brasileño
-      </h1>
-
-      <p class="max-w-2xl mx-auto text-sm sm:text-lg text-inst-ink force-white bg-white/95 border border-[#084D0B]/20 rounded-2xl px-5 py-3.5 sm:px-6 sm:py-4 leading-relaxed font-medium mb-6 sm:mb-8">
-        Educación integral con valores cristianos. Un semillero donde cada estudiante crece en lo moral, espiritual e intelectual bajo el principio:
-        <strong class="text-inst-moss">"El principio de la sabiduría es el temor de Dios"</strong> (Proverbios 1:7).
-      </p>
-
-      <div class="flex flex-row items-center justify-center gap-3 sm:gap-4">
-        <a href="#uniformes" class="bg-inst-green hover:bg-inst-moss text-white font-bold px-5 sm:px-7 py-3 sm:py-3.5 rounded-xl text-xs sm:text-base transition inline-flex items-center justify-center gap-2">
-          <i data-lucide="shirt" class="w-4 h-4 sm:w-5 sm:h-5 text-inst-goldBright"></i>
-          Uniformes
-        </a>
-        <a href="#logros-2026" class="force-white bg-white hover:border-inst-moss text-inst-green border-2 border-inst-green font-bold px-5 sm:px-7 py-3 sm:py-3.5 rounded-xl text-xs sm:text-base transition inline-flex items-center justify-center gap-2" style="background-color: #FFFFFF !important;">
-          Logros 2026
-          <i data-lucide="arrow-right" class="w-4 h-4"></i>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sección 1: Historia (Carrusel Horizontal Deslizable) -->
-  <section id="historia" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-10">
-        <div>
-          <span class="inline-block force-white bg-white border border-inst-green text-inst-green text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-md mb-2">
-            Reseña Institucional
-          </span>
-          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-inst-green">
-            Nuestra Historia
-          </h2>
-          <p class="text-inst-muted mt-1 text-xs sm:text-base">
-            Desliza horizontalmente para recorrer las etapas principales del colegio.
-          </p>
-        </div>
-
-        <div class="flex items-center gap-1.5 self-end">
-          <button type="button" onclick="scrollCarousel('history-carousel', -1)" aria-label="Etapa anterior" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          </button>
-          <button type="button" onclick="scrollCarousel('history-carousel', 1)" aria-label="Siguiente etapa" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-          </button>
-        </div>
-      </div>
-
-      <div id="history-carousel" class="h-carousel gap-4 sm:gap-6 pb-2" onscroll="updateDots('history-carousel', 'history-dots')">
-        <article class="h-slide w-[84%] sm:w-[46%] lg:w-[24%] force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block text-[11px] font-extrabold tracking-wide text-inst-green border border-[#084D0B]/25 px-2.5 py-0.5 rounded-md mb-3">
-              01 · Orígenes
-            </span>
-            <h3 class="font-serif text-lg font-bold text-inst-green mb-2.5">
-              Misión Brasileña y María Becerra de Nascimento
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-              Inició en el local de la misión brasileña como una pequeña escuela fundada por <strong class="text-inst-ink">María Becerra de Nascimento</strong> junto a las viviendas misioneras y la primera Iglesia.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-[#084D0B]/10 text-[11px] font-bold text-inst-green">
-            Fundación Educativa
-          </div>
-        </article>
-
-        <article class="h-slide w-[84%] sm:w-[46%] lg:w-[24%] force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block text-[11px] font-extrabold tracking-wide text-inst-green bg-inst-goldBright/35 px-2.5 py-0.5 rounded-md mb-3">
-              02 · Año 1981
-            </span>
-            <h3 class="font-serif text-lg font-bold text-inst-green mb-2.5">
-              Convención Bautista Boliviana
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-              En 1981 pasa a la <strong class="text-inst-ink">Convención Bautista Boliviana</strong> con apoyo del <strong class="text-inst-ink">Pr. Jader Malafaia</strong>, bajo la dirección del <strong class="text-inst-ink">Pr. Edmundo Añez Pedriel</strong> y la <strong class="text-inst-ink">Prof. Analia Flores de Arandia</strong>.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-[#084D0B]/10 text-[11px] font-bold text-inst-green">
-            Consolidación Institucional
-          </div>
-        </article>
-
-        <article class="h-slide w-[84%] sm:w-[46%] lg:w-[24%] force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block text-[11px] font-extrabold tracking-wide text-inst-green bg-inst-goldBright/35 px-2.5 py-0.5 rounded-md mb-3">
-              03 · Crecimiento
-            </span>
-            <h3 class="font-serif text-lg font-bold text-inst-green mb-2.5">
-              De la Av. Uruguay al Tercer Anillo
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-              Tras funcionar en la <strong class="text-inst-ink">Av. Uruguay</strong> superando cerca de 1.000 estudiantes, el colegio consolidó su sede en el <strong class="text-inst-ink">Tercer Anillo</strong>.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-[#084D0B]/10 text-[11px] font-bold text-inst-green">
-            Infraestructura Propia
-          </div>
-        </article>
-
-        <article class="h-slide w-[84%] sm:w-[46%] lg:w-[24%] force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block text-[11px] font-extrabold tracking-wide text-inst-green border border-[#084D0B]/25 px-2.5 py-0.5 rounded-md mb-3">
-              04 · Presente (65+ Años)
-            </span>
-            <h3 class="font-serif text-lg font-bold text-inst-green mb-2.5">
-              Formación Integral Cristiana
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-              Formación <strong class="text-inst-ink">moral, espiritual e intelectual</strong> bajo el principio bíblico de Proverbios 1:7 al servicio de Santa Cruz.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-[#084D0B]/10 text-[11px] font-bold text-inst-green">
-            Proverbios 1:7
-          </div>
-        </article>
-      </div>
-
-      <div id="history-dots" class="flex lg:hidden items-center justify-center gap-2 mt-4">
-        <span class="w-6 h-2 rounded-full bg-inst-green transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sección 2: Uniformes (Carrusel Horizontal Deslizable) -->
-  <section id="uniformes" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6 sm:mb-10">
-        <div>
-          <span class="inline-block bg-inst-goldBright text-inst-green text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-md mb-2">
-            Indumentaria Oficial
-          </span>
-          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-inst-green">
-            Uniformes del Colegio
-          </h2>
-          <p class="text-inst-muted mt-1.5 max-w-2xl text-xs sm:text-base leading-relaxed">
-            Desliza horizontalmente para ver cada prenda y toca cualquier fotografía para ampliarla. En Uniforme Blanco y Uniforme de Educación Física puedes elegir la talla y consultar disponibilidad por WhatsApp al +591 69089236.
-          </p>
-        </div>
-
-        <div class="flex flex-wrap items-center justify-between gap-3">
-          <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filtrar uniformes">
-            <button type="button" data-filter="todos" onclick="filterUniforms('todos', this)" class="filter-btn bg-inst-green text-white px-3.5 py-1.5 rounded-xl text-xs font-bold transition">
-              Todos
-            </button>
-            <button type="button" data-filter="diario" onclick="filterUniforms('diario', this)" class="filter-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-3.5 py-1.5 rounded-xl text-xs font-bold transition">
-              Diario
-            </button>
-            <button type="button" data-filter="deportivo" onclick="filterUniforms('deportivo', this)" class="filter-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-3.5 py-1.5 rounded-xl text-xs font-bold transition">
-              Educación Física
-            </button>
-          </div>
-
-          <div class="flex items-center gap-1.5">
-            <button type="button" onclick="scrollCarousel('uniforms-carousel', -1)" aria-label="Uniforme anterior" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-              <i data-lucide="chevron-left" class="w-4 h-4"></i>
-            </button>
-            <button type="button" onclick="scrollCarousel('uniforms-carousel', 1)" aria-label="Siguiente uniforme" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-              <i data-lucide="chevron-right" class="w-4 h-4"></i>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <div id="uniforms-carousel" class="h-carousel gap-4 sm:gap-6 pb-2" onscroll="updateDots('uniforms-carousel', 'uniforms-dots')">
-        <!-- Imagen modelo: solo título e imagen ampliable, sin descripción, precio, talla ni WhatsApp -->
-        <article class="uniform-card h-slide w-[85%] sm:w-[46%] lg:w-[32%] force-white bg-white rounded-2xl border border-[#084D0B]/20 overflow-hidden flex flex-col justify-between" data-category="diario" data-uniform-name="Imagen modelo" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 sm:h-64 force-white bg-white border-b border-[#084D0B]/15 flex items-center justify-center p-4" style="background-color: #FFFFFF !important;">
-              <img
-                id="img-u1"
-                src="https://drive.google.com/uc?export=view&id=1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3"
-                data-drive-id="1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3"
-                alt="Imagen modelo"
-                onclick="openImageLightbox('img-u1', 'Imagen modelo', 'uniforms')"
-                class="w-full h-full object-contain rounded-xl cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Imagen modelo')"
-              >
-              <button
-                type="button"
-                onclick="openImageLightbox('img-u1', 'Imagen modelo', 'uniforms')"
-                aria-label="Ampliar fotografía de Imagen modelo"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green leading-snug">Imagen modelo</h3>
-            </div>
-          </div>
-        </article>
-
-        <!-- Uniforme Blanco -->
-        <article class="uniform-card h-slide w-[85%] sm:w-[46%] lg:w-[32%] force-white bg-white rounded-2xl border border-[#084D0B]/20 overflow-hidden flex flex-col justify-between" data-category="diario" data-uniform-name="Uniforme Blanco" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 sm:h-64 force-white bg-white border-b border-[#084D0B]/15 flex items-center justify-center p-4" style="background-color: #FFFFFF !important;">
-              <img
-                id="img-u2"
-                src="https://drive.google.com/uc?export=view&id=1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe"
-                data-drive-id="1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe"
-                alt="Uniforme Blanco"
-                onclick="openImageLightbox('img-u2', 'Uniforme Blanco', 'uniforms')"
-                class="w-full h-full object-contain rounded-xl cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Uniforme Blanco')"
-              >
-              <button
-                type="button"
-                onclick="openImageLightbox('img-u2', 'Uniforme Blanco', 'uniforms')"
-                aria-label="Ampliar fotografía de Uniforme Blanco"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <div class="flex items-start justify-between gap-2 mb-2.5">
-                <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green leading-snug">Uniforme Blanco</h3>
-              </div>
-
-              <div class="flex flex-wrap gap-1.5 mb-3" role="group" aria-label="Cambiar vista de Uniforme Blanco">
-                <button
-                  type="button"
-                  onclick="switchUniformView('img-u2', '1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe', 'Uniforme Blanco', this)"
-                  class="u2-view-btn bg-inst-green text-white px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Polera
-                </button>
-                <button
-                  type="button"
-                  onclick="switchUniformView('img-u2', '1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3', 'Uniforme Blanco · Modelo', this)"
-                  class="u2-view-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Modelo
-                </button>
-              </div>
-
-              <p class="text-xs text-inst-muted leading-relaxed whitespace-pre-line">Uniforme Blanco institucional.
-Los precios 
-Talla 4 - 8 : 90bs
-Talla 10-14 : 105bs
-Talla 16-M : 115bs
-Talla L-XL : 125bs
-Talla 2XL : 135bs</p>
-
-              <div class="mt-3.5 pt-3 border-t border-[#084D0B]/15">
-                <label for="select-size-u2" class="block text-[11px] font-bold text-inst-green mb-1.5">
-                  Elige la talla:
-                </label>
-                <select
-                  id="select-size-u2"
-                  onchange="syncCardSize('Uniforme Blanco', this.value, 'wa-link-u2')"
-                  class="uniform-size-select w-full force-white bg-white border border-[#084D0B]/30 focus:border-inst-green rounded-xl px-3 py-2 text-xs font-bold text-inst-ink outline-none mb-2.5"
-                >
-                  <option value="Talla 4" selected>Talla 4</option>
-                  <option value="Talla 6">Talla 6</option>
-                  <option value="Talla 8">Talla 8</option>
-                  <option value="Talla 10">Talla 10</option>
-                  <option value="Talla 12">Talla 12</option>
-                  <option value="Talla 14">Talla 14</option>
-                  <option value="Talla 16">Talla 16</option>
-                  <option value="Talla S">Talla S</option>
-                  <option value="Talla M">Talla M</option>
-                  <option value="Talla L">Talla L</option>
-                  <option value="Talla XL">Talla XL</option>
-                  <option value="Talla 2XL">Talla 2XL</option>
-                </select>
-                <a
-                  id="wa-link-u2"
-                  href="https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20Blanco."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="w-full bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-3 rounded-xl transition inline-flex items-center justify-center gap-1.5"
-                >
-                  <i data-lucide="message-circle" class="w-4 h-4 text-inst-goldBright"></i>
-                  Consultar disponibilidad
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Uniforme Blanco</span>
-            <button type="button" onclick="openUniformInfo('Uniforme Blanco')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
-              Ver detalles
-            </button>
-          </div>
-        </article>
-
-        <!-- Uniforme de Educación Física -->
-        <article class="uniform-card h-slide w-[85%] sm:w-[46%] lg:w-[32%] force-white bg-white rounded-2xl border border-[#084D0B]/20 overflow-hidden flex flex-col justify-between" data-category="deportivo" data-uniform-name="Uniforme de Educación Física" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 sm:h-64 force-white bg-white border-b border-[#084D0B]/15 flex items-center justify-center p-4" style="background-color: #FFFFFF !important;">
-              <img
-                id="img-u3"
-                src="https://drive.google.com/uc?export=view&id=1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF"
-                data-drive-id="1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF"
-                alt="Uniforme de Educación Física"
-                onclick="openImageLightbox('img-u3', 'Uniforme de Educación Física', 'uniforms')"
-                class="w-full h-full object-contain rounded-xl cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Uniforme de Educación Física')"
-              >
-              <button
-                type="button"
-                onclick="openImageLightbox('img-u3', 'Uniforme de Educación Física', 'uniforms')"
-                aria-label="Ampliar fotografía de Uniforme de Educación Física"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <div class="flex items-start justify-between gap-2 mb-2.5">
-                <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green leading-snug">Uniforme de Educación Física</h3>
-              </div>
-
-              <div class="flex flex-wrap gap-1.5 mb-3" role="group" aria-label="Cambiar vista de Uniforme de Educación Física">
-                <button
-                  type="button"
-                  onclick="switchUniformView('img-u3', '1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF', 'Uniforme de Educación Física', this)"
-                  class="u3-view-btn bg-inst-green text-white px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Polera
-                </button>
-                <button
-                  type="button"
-                  onclick="switchUniformView('img-u3', '1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3', 'Uniforme de Educación Física · Modelo', this)"
-                  class="u3-view-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Modelo
-                </button>
-              </div>
-
-              <p class="text-xs text-inst-muted leading-relaxed whitespace-pre-line">Uniforme de Educación Física.
-Los precios 
-Talla 4 - 8 : 90bs
-Talla 10-14 : 105bs
-Talla 16-M : 115bs
-Talla L-XL : 125bs
-Talla 2XL : 135bs</p>
-
-              <div class="mt-3.5 pt-3 border-t border-[#084D0B]/15">
-                <label for="select-size-u3" class="block text-[11px] font-bold text-inst-green mb-1.5">
-                  Elige la talla:
-                </label>
-                <select
-                  id="select-size-u3"
-                  onchange="syncCardSize('Uniforme de Educación Física', this.value, 'wa-link-u3')"
-                  class="uniform-size-select w-full force-white bg-white border border-[#084D0B]/30 focus:border-inst-green rounded-xl px-3 py-2 text-xs font-bold text-inst-ink outline-none mb-2.5"
-                >
-                  <option value="Talla 4" selected>Talla 4</option>
-                  <option value="Talla 6">Talla 6</option>
-                  <option value="Talla 8">Talla 8</option>
-                  <option value="Talla 10">Talla 10</option>
-                  <option value="Talla 12">Talla 12</option>
-                  <option value="Talla 14">Talla 14</option>
-                  <option value="Talla 16">Talla 16</option>
-                  <option value="Talla S">Talla S</option>
-                  <option value="Talla M">Talla M</option>
-                  <option value="Talla L">Talla L</option>
-                  <option value="Talla XL">Talla XL</option>
-                  <option value="Talla 2XL">Talla 2XL</option>
-                </select>
-                <a
-                  id="wa-link-u3"
-                  href="https://wa.me/59169089236?text=Hola%2C%20quisiera%20saber%20si%20hay%20disponibilidad%20de%20la%20Talla%204%20en%20Uniforme%20de%20Educaci%C3%B3n%20F%C3%ADsica."
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="w-full bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-3 rounded-xl transition inline-flex items-center justify-center gap-1.5"
-                >
-                  <i data-lucide="message-circle" class="w-4 h-4 text-inst-goldBright"></i>
-                  Consultar disponibilidad
-                </a>
-              </div>
-            </div>
-          </div>
-
-          <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Uniforme de Educación Física</span>
-            <button type="button" onclick="openUniformInfo('Uniforme de Educación Física')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
-              Ver detalles
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <div id="uniforms-dots" class="flex lg:hidden items-center justify-center gap-2 mt-4">
-        <span class="w-6 h-2 rounded-full bg-inst-green transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sección 3: Actividades 2026 (Carrusel Horizontal Deslizable) -->
-  <section id="actividades-2026" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-10">
-        <div>
-          <span class="inline-block bg-inst-goldBright text-inst-green text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-md mb-2">
-            Agenda Institucional
-          </span>
-          <h2 class="card-title-exact font-serif text-2xl sm:text-4xl font-bold text-inst-green">
-            Actividades 2026
-          </h2>
-          <p class="text-inst-muted mt-1 text-xs sm:text-base">
-            Desliza horizontalmente para ver las actividades y fotografías del año 2026.
-          </p>
-        </div>
-
-        <div class="flex items-center gap-1.5 self-end">
-          <button type="button" onclick="scrollCarousel('activities-carousel', -1)" aria-label="Actividad anterior" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          </button>
-          <button type="button" onclick="scrollCarousel('activities-carousel', 1)" aria-label="Siguiente actividad" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-          </button>
-        </div>
-      </div>
-
-      <div id="activities-carousel" class="h-carousel gap-4 sm:gap-6 pb-2" onscroll="updateDots('activities-carousel', 'activities-dots')">
-        <!-- FEXPOARTE "SARELY" 2026 con 4 fotos -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
-              <img
-                id="fexpoarte-main-img"
-                src="https://drive.google.com/uc?export=view&id=1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY"
-                data-drive-id="1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY"
-                alt='FEXPOARTE "SARELY" 2026'
-                onclick="openImageLightbox('fexpoarte-main-img', 'FEXPOARTE \"SARELY\" 2026', 'activities')"
-                class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'FEXPOARTE SARELY 2026')"
-              >
-              <span class="card-title-exact absolute top-3 left-3 bg-inst-goldBright text-inst-green text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Actividades 2026
-              </span>
-              <span id="fexpoarte-counter" class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 text-[10px] font-bold px-2.5 py-1 rounded-lg" style="background-color: #FFFFFF !important;">
-                Foto 1 de 4
-              </span>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1.5">
-                FEXPOARTE "SARELY" 2026
-              </h3>
-              <p class="text-xs sm:text-sm text-inst-muted leading-relaxed mb-3.5">
-                Expresión artística y cultural de nuestros estudiantes en FEXPOARTE "SARELY" 2026. Selecciona una foto para ver las 4 imágenes:
-              </p>
-
-              <div class="flex flex-wrap gap-1.5" role="group" aria-label='Galería FEXPOARTE "SARELY" 2026'>
-                <button
-                  type="button"
-                  onclick="switchGalleryPhoto('fexpoarte-main-img', 'fexpoarte-counter', '1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY', 1, 4, 'FEXPOARTE SARELY 2026 - 1', this)"
-                  class="fexpoarte-thumb-btn bg-inst-green text-white px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Foto 1
-                </button>
-                <button
-                  type="button"
-                  onclick="switchGalleryPhoto('fexpoarte-main-img', 'fexpoarte-counter', '1cEL69bcHB-mnJ1a4OPU7w-4oKfzANpla', 2, 4, 'FEXPOARTE SARELY 2026 - 2', this)"
-                  class="fexpoarte-thumb-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Foto 2
-                </button>
-                <button
-                  type="button"
-                  onclick="switchGalleryPhoto('fexpoarte-main-img', 'fexpoarte-counter', '126uHfey2DXp3j2z2EG33UipV9x_0XvB-', 3, 4, 'FEXPOARTE SARELY 2026 - 3', this)"
-                  class="fexpoarte-thumb-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Foto 3
-                </button>
-                <button
-                  type="button"
-                  onclick="switchGalleryPhoto('fexpoarte-main-img', 'fexpoarte-counter', '10ipfzaCG4ninRqv8UBmkTr9_oJQ-y3h9', 4, 4, 'FEXPOARTE SARELY 2026 - 4', this)"
-                  class="fexpoarte-thumb-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Foto 4
-                </button>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Día de la familia -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
-              <img
-                id="dia-familia-img"
-                src="https://lh3.googleusercontent.com/d/1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN=w1200"
-                data-drive-id="1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN"
-                alt="Día de la familia"
-                onclick="openImageLightbox('dia-familia-img', 'Día de la familia', 'activities')"
-                class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Día de la familia')"
-              >
-              <span class="card-title-exact absolute top-3 left-3 bg-inst-green text-white text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Actividades 2026
-              </span>
-              <button
-                type="button"
-                onclick="openImageLightbox('dia-familia-img', 'Día de la familia', 'activities')"
-                aria-label="Ampliar fotografía de Día de la familia"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1.5">
-                Día de la familia
-              </h3>
-              <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Encuentro de confraternización, integración y alegría compartida junto a las familias del Colegio Bautista Boliviano Brasileño en la gestión 2026.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Comunidad CBBB</span>
-            <button type="button" onclick="openImageLightbox('dia-familia-img', 'Día de la familia', 'activities')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
-              Ampliar imagen
-            </button>
-          </div>
-        </article>
-
-        <!-- Noche de campeones -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
-              <img
-                id="noche-campeones-img"
-                src="https://lh3.googleusercontent.com/d/1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3=w1200"
-                data-drive-id="1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3"
-                alt="Noche de campeones"
-                onclick="openImageLightbox('noche-campeones-img', 'Noche de campeones', 'activities')"
-                class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Noche de campeones')"
-              >
-              <span class="card-title-exact absolute top-3 left-3 bg-inst-goldBright text-inst-green text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Actividades 2026
-              </span>
-              <button
-                type="button"
-                onclick="openImageLightbox('noche-campeones-img', 'Noche de campeones', 'activities')"
-                aria-label="Ampliar fotografía de Noche de campeones"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1.5">
-                Noche de campeones
-              </h3>
-              <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Gala institucional de reconocimiento al esfuerzo, talento y excelencia de nuestros docentes destacados del Colegio Bautista Boliviano Brasileño.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Gala Institucional 2026</span>
-            <button type="button" onclick="openImageLightbox('noche-campeones-img', 'Noche de campeones', 'activities')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
-              Ampliar imagen
-            </button>
-          </div>
-        </article>
-
-        <!-- Tarjeta adicional de actividades formativas -->
-        <article class="h-slide w-[85%] sm:w-[48%] lg:w-[30%] force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block border border-[#084D0B]/25 text-inst-green text-[11px] font-extrabold px-2.5 py-0.5 rounded-md mb-3">
-              Vida Institucional
-            </span>
-            <h3 class="font-serif text-lg font-bold text-inst-green mb-2">
-              Encuentros Culturales y Cívicos 2026
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-              Actividades escolares que promueven la creatividad, el trabajo en equipo y los valores cristianos de nuestra comunidad.
-            </p>
-          </div>
-          <div class="mt-4 pt-3 border-t border-[#084D0B]/10 text-[11px] font-bold text-inst-green">
-            Comunidad CBBB
-          </div>
-        </article>
-      </div>
-
-      <div id="activities-dots" class="flex lg:hidden items-center justify-center gap-2 mt-4">
-        <span class="w-6 h-2 rounded-full bg-inst-green transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sección 4: Logros 2026 (Carrusel Horizontal Deslizable) -->
-  <section id="logros-2026" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 sm:mb-10">
-        <div>
-          <span class="inline-block bg-inst-goldBright text-inst-green text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-md mb-2">
-            Orgullo Institucional
-          </span>
-          <h2 class="card-title-exact font-serif text-2xl sm:text-4xl font-bold text-inst-green">
-            Logros 2026
-          </h2>
-          <p class="text-inst-muted mt-1 text-xs sm:text-base">
-            Desliza horizontalmente para conocer los destacados logros académicos, artísticos y deportivos del año 2026.
-          </p>
-        </div>
-
-        <div class="flex items-center gap-1.5 self-end">
-          <button type="button" onclick="scrollCarousel('achievements-carousel', -1)" aria-label="Logro anterior" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-            <i data-lucide="chevron-left" class="w-4 h-4"></i>
-          </button>
-          <button type="button" onclick="scrollCarousel('achievements-carousel', 1)" aria-label="Siguiente logro" class="w-9 h-9 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition">
-            <i data-lucide="chevron-right" class="w-4 h-4"></i>
-          </button>
-        </div>
-      </div>
-
-      <div id="achievements-carousel" class="h-carousel gap-4 sm:gap-6 pb-2" onscroll="updateDots('achievements-carousel', 'achievements-dots')">
-        <!-- Campeones del FESTICOR 2026 con galería de 3 fotos -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
-              <img
-                id="festicor-main-img"
-                src="https://drive.google.com/uc?export=view&id=1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN"
-                data-drive-id="1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN"
-                alt="🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆"
-                onclick="openImageLightbox('festicor-main-img', '🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆', 'achievements')"
-                class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'CAMPEONES DEL FESTICOR 2026')"
-              >
-              <span class="card-title-exact absolute top-3 left-3 bg-inst-goldBright text-inst-green text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Logros 2026
-              </span>
-              <span id="festicor-counter" class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 text-[10px] font-bold px-2.5 py-1 rounded-lg" style="background-color: #FFFFFF !important;">
-                Foto 1 de 3
-              </span>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1.5">
-                🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆
-              </h3>
-              <p class="text-xs sm:text-sm text-inst-muted leading-relaxed mb-3.5">
-                Nuestros estudiantes obtuvieron el primer lugar en FESTICOR 2026. Selecciona una foto para ver las 3 imágenes:
-              </p>
-
-              <div class="flex flex-wrap gap-1.5" role="group" aria-label="Galería CAMPEONES DEL FESTICOR 2026">
-                <button
-                  type="button"
-                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN', 1, 3, 'CAMPEONES DEL FESTICOR 2026 - 1', this)"
-                  class="festicor-thumb-btn bg-inst-green text-white px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Foto 1
-                </button>
-                <button
-                  type="button"
-                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1xlBVolEXsWjygZzy-YzM7O_mOXiLVZaz', 2, 3, 'CAMPEONES DEL FESTICOR 2026 - 2', this)"
-                  class="festicor-thumb-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Foto 2
-                </button>
-                <button
-                  type="button"
-                  onclick="switchGalleryPhoto('festicor-main-img', 'festicor-counter', '1ie_39sH5T5Vk7eLctVTtK8zLaQate-Rv', 3, 3, 'CAMPEONES DEL FESTICOR 2026 - 3', this)"
-                  class="festicor-thumb-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-2.5 py-1 rounded-lg text-[11px] font-bold transition"
-                >
-                  Foto 3
-                </button>
-              </div>
-            </div>
-          </div>
-        </article>
-
-        <!-- Campeona natación · Victoria Micaela Núñez -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
-              <img
-                id="logro-natacion-img"
-                src="https://drive.google.com/uc?export=view&id=1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1"
-                data-drive-id="1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1"
-                alt="Campeona natación · Victoria Micaela Núñez"
-                onclick="openImageLightbox('logro-natacion-img', 'Campeona natación · Victoria Micaela Núñez', 'achievements')"
-                class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Campeona natación · Victoria Micaela Núñez')"
-              >
-              <span class="card-title-exact absolute top-3 left-3 bg-inst-green text-white text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Logros 2026
-              </span>
-              <button
-                type="button"
-                onclick="openImageLightbox('logro-natacion-img', 'Campeona natación · Victoria Micaela Núñez', 'achievements')"
-                aria-label="Ampliar fotografía de Campeona natación · Victoria Micaela Núñez"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1.5">
-                Campeona natación · Victoria Micaela Núñez
-              </h3>
-              <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Destacada participación y título en natación representando al Colegio Bautista Boliviano Brasileño en la gestión 2026.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Deportes CBBB 2026</span>
-            <button type="button" onclick="openImageLightbox('logro-natacion-img', 'Campeona natación · Victoria Micaela Núñez', 'achievements')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
-              Ampliar imagen
-            </button>
-          </div>
-        </article>
-
-        <!-- Campeones Química -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
-              <img
-                id="logro-quimica-img"
-                src="https://drive.google.com/uc?export=view&id=1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA"
-                data-drive-id="1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA"
-                alt="Campeones Química"
-                onclick="openImageLightbox('logro-quimica-img', 'Campeones Química', 'achievements')"
-                class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Campeones Química')"
-              >
-              <span class="card-title-exact absolute top-3 left-3 bg-inst-goldBright text-inst-green text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Logros 2026
-              </span>
-              <button
-                type="button"
-                onclick="openImageLightbox('logro-quimica-img', 'Campeones Química', 'achievements')"
-                aria-label="Ampliar fotografía de Campeones Química"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1.5">
-                Campeones Química
-              </h3>
-              <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Excelencia académica y científica de nuestros estudiantes campeones en Química durante el año 2026.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Ciencias CBBB 2026</span>
-            <button type="button" onclick="openImageLightbox('logro-quimica-img', 'Campeones Química', 'achievements')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
-              Ampliar imagen
-            </button>
-          </div>
-        </article>
-
-        <!-- Campeona de gimnasia · Bruna Leticia Aguilar Paniagua -->
-        <article class="h-slide w-[88%] sm:w-[54%] lg:w-[42%] force-white bg-white rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green overflow-hidden flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <div class="relative h-56 force-white bg-white border-b border-[#084D0B]/15 overflow-hidden">
-              <img
-                id="logro-gimnasia-img"
-                src="https://drive.google.com/uc?export=view&id=1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF"
-                data-drive-id="1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF"
-                alt="Campeona de gimnasia · Bruna Leticia Aguilar Paniagua"
-                onclick="openImageLightbox('logro-gimnasia-img', 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua', 'achievements')"
-                class="w-full h-full object-cover cursor-zoom-in"
-                onerror="handleDriveImageError(this, 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua')"
-              >
-              <span class="card-title-exact absolute top-3 left-3 bg-inst-green text-white text-[10px] font-extrabold px-2.5 py-1 rounded-lg">
-                Logros 2026
-              </span>
-              <button
-                type="button"
-                onclick="openImageLightbox('logro-gimnasia-img', 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua', 'achievements')"
-                aria-label="Ampliar fotografía de Campeona de gimnasia · Bruna Leticia Aguilar Paniagua"
-                class="card-title-exact absolute bottom-2.5 right-2.5 force-white bg-white text-inst-green border border-[#084D0B]/25 hover:border-inst-green text-[10px] font-bold px-2.5 py-1 rounded-lg inline-flex items-center gap-1 transition"
-                style="background-color: #FFFFFF !important;"
-              >
-                <i data-lucide="maximize-2" class="w-3 h-3"></i>
-                Ver foto
-              </button>
-            </div>
-
-            <div class="p-5 force-white bg-white" style="background-color: #FFFFFF !important;">
-              <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1.5">
-                Campeona de gimnasia · Bruna Leticia Aguilar Paniagua
-              </h3>
-              <p class="text-xs sm:text-sm text-inst-muted leading-relaxed">
-                Brillante desempeño y campeonato en gimnasia de Bruna Leticia Aguilar Paniagua, orgullo del Colegio Bautista Boliviano Brasileño en 2026.
-              </p>
-            </div>
-          </div>
-          <div class="px-5 py-3 force-white bg-white border-t border-[#084D0B]/15 flex items-center justify-between text-[11px]" style="background-color: #FFFFFF !important;">
-            <span class="card-title-exact font-bold text-inst-green">Deportes CBBB 2026</span>
-            <button type="button" onclick="openImageLightbox('logro-gimnasia-img', 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua', 'achievements')" class="card-title-exact font-extrabold text-inst-green hover:text-inst-moss underline underline-offset-4">
-              Ampliar imagen
-            </button>
-          </div>
-        </article>
-      </div>
-
-      <div id="achievements-dots" class="flex lg:hidden items-center justify-center gap-2 mt-4">
-        <span class="w-6 h-2 rounded-full bg-inst-green transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-        <span class="w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all"></span>
-      </div>
-    </div>
-  </section>
-
-  <!-- Sección 5: Contactos -->
-  <section id="contactos" class="py-12 sm:py-20 force-white bg-white border-b border-[#084D0B]/20" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="mb-6 sm:mb-10">
-        <span class="inline-block bg-inst-goldBright text-inst-green text-[11px] font-extrabold tracking-wide px-3 py-1 rounded-md mb-2">
-          Canales Oficiales
-        </span>
-        <h2 class="card-title-exact font-serif text-2xl sm:text-4xl font-bold text-inst-green">
-          Contactos
-        </h2>
-        <p class="text-inst-muted mt-1 text-xs sm:text-base">
-          Comunícate directamente con nuestras áreas institucionales.
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black text-green-950 leading-tight">
+          Colegio Bautista Boliviano Brasileño
+        </h1>
+        <p class="text-gray-600 text-base leading-relaxed">
+          Formación integral, excelencia académica, deporte, música y vida comunitaria en Los Tureres, Santa Cruz de la Sierra. Consulta uniformes, actividades 2026, logros estudiantiles y comunícate directo con nuestras áreas.
         </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#uniformes" class="px-5 py-3 rounded-xl bg-green-800 text-white font-bold text-sm hover:bg-green-900 transition shadow-sm">
+            Ver Uniformes
+          </a>
+          <a href="#logros" class="px-5 py-3 rounded-xl bg-amber-500 text-white font-bold text-sm hover:bg-amber-600 transition shadow-sm">
+            Logros 2026
+          </a>
+          <a href="#contacto" class="px-5 py-3 rounded-xl bg-white text-green-900 border border-green-800 font-bold text-sm hover:bg-green-50 transition">
+            Canales de WhatsApp
+          </a>
+        </div>
       </div>
 
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 sm:gap-6">
-        <article class="force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block text-[11px] font-extrabold text-inst-green border border-[#084D0B]/25 px-2.5 py-0.5 rounded-md mb-3">
-              Uniformes
-            </span>
-            <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1">
-              Uniforme :+591 69089236
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted">
-              Consultas sobre uniformes y tallas del colegio.
-            </p>
-          </div>
-          <a
-            href="https://wa.me/59169089236?text=Hola%2C%20quisiera%20consultar%20sobre%20los%20uniformes%20del%20colegio."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-4 bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-4 rounded-xl transition inline-flex items-center justify-center gap-2"
+      <div class="lg:col-span-6">
+        <div class="rounded-2xl overflow-hidden border border-gray-200 shadow-md bg-gray-100 aspect-[16/10]">
+          <img
+            src="[https://lh3.googleusercontent.com/d/1gqH6Q3YxHhcTy6DuvVn6DC2VoSykUaP8](https://lh3.googleusercontent.com/d/1gqH6Q3YxHhcTy6DuvVn6DC2VoSykUaP8)"
+            alt="Fachada del Colegio Bautista Boliviano Brasileño"
+            data-fallback="[https://lh3.googleusercontent.com/d/1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy](https://lh3.googleusercontent.com/d/1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy)"
+            class="w-full h-full object-cover cursor-pointer"
+            onclick="abrirVisor(this.src, this.alt)"
+            onerror="if(this.dataset.fallback && this.src!==this.dataset.fallback){this.src=this.dataset.fallback;}"
           >
-            <i data-lucide="message-circle" class="w-4 h-4 text-inst-goldBright"></i>
-            Escribir por WhatsApp
-          </a>
-        </article>
-
-        <article class="force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-goldBright flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block text-[11px] font-extrabold text-inst-green bg-inst-goldBright/35 px-2.5 py-0.5 rounded-md mb-3">
-              Información
-            </span>
-            <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1">
-              Información : +591 62193905
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted">
-              Atención e información general del Colegio Bautista Boliviano Brasileño.
-            </p>
-          </div>
-          <a
-            href="https://wa.me/59162193905?text=Hola%2C%20quisiera%20solicitar%20informaci%C3%B3n%20del%20Colegio%20Bautista%20Boliviano%20Brasile%C3%B1o."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-4 bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-4 rounded-xl transition inline-flex items-center justify-center gap-2"
-          >
-            <i data-lucide="message-circle" class="w-4 h-4 text-inst-goldBright"></i>
-            Escribir por WhatsApp
-          </a>
-        </article>
-
-        <article class="force-white bg-white p-6 rounded-2xl border border-[#084D0B]/20 border-t-4 border-t-inst-green flex flex-col justify-between" style="background-color: #FFFFFF !important;">
-          <div>
-            <span class="inline-block text-[11px] font-extrabold text-inst-green border border-[#084D0B]/25 px-2.5 py-0.5 rounded-md mb-3">
-              Regencia
-            </span>
-            <h3 class="card-title-exact font-serif text-lg font-bold text-inst-green mb-1">
-              Licencia para alumno(Regencia) : +591 74170131
-            </h3>
-            <p class="text-xs sm:text-sm text-inst-muted">
-              Trámites y licencias estudiantiles ante Regencia.
-            </p>
-          </div>
-          <a
-            href="https://wa.me/59174170131?text=Hola%2C%20quisiera%20consultar%20sobre%20licencia%20para%20alumno%20(Regencia)."
-            target="_blank"
-            rel="noopener noreferrer"
-            class="mt-4 bg-inst-green hover:bg-inst-moss text-white text-xs font-bold py-2.5 px-4 rounded-xl transition inline-flex items-center justify-center gap-2"
-          >
-            <i data-lucide="message-circle" class="w-4 h-4 text-inst-goldBright"></i>
-            Escribir por WhatsApp
-          </a>
-        </article>
+        </div>
+        <p class="text-xs text-gray-500 mt-2 text-center">Toca la imagen para ampliarla · Campus y comunidad C.B.B.B.</p>
       </div>
     </div>
   </section>
 
-  <!-- Pie de página sobre blanco puro -->
-  <footer id="contacto" class="force-white bg-white border-t-4 border-inst-green pt-12 pb-8" style="background-color: #FFFFFF !important;">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-10 border-b border-[#084D0B]/15">
-        <div>
-          <h3 class="font-serif text-xl font-bold text-inst-green mb-2">
-            Colegio Bautista Boliviano Brasileño
-          </h3>
-          <p class="text-xs sm:text-sm text-inst-muted leading-relaxed mb-3">
-            Formación moral, espiritual e intelectual al servicio de las familias de Santa Cruz de la Sierra.
-          </p>
-          <p class="text-xs italic font-semibold text-inst-forest">
-            "El principio de la sabiduría es el temor de Dios" — Proverbios 1:7
-          </p>
-        </div>
+  <!-- Nuestra Historia -->
+  <section id="historia" class="py-12 max-w-6xl mx-auto px-4 border-b border-gray-100">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+      <div>
+        <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Identidad Institucional</p>
+        <h2 class="text-2xl sm:text-3xl font-extrabold text-green-950">Nuestra Historia y Niveles</h2>
+      </div>
+      <p class="text-sm text-gray-600 max-w-xl">
+        Comprometidos con el crecimiento académico, humano y espiritual de nuestros estudiantes desde los primeros pasos en el nivel inicial.
+      </p>
+    </div>
 
-        <div>
-          <h4 class="text-xs font-extrabold tracking-wide text-inst-green mb-3">
-            Ubicación y Contactos
-          </h4>
-          <ul class="space-y-2 text-xs sm:text-sm text-inst-muted">
-            <li class="flex items-start gap-2">
-              <i data-lucide="map-pin" class="w-4 h-4 text-inst-green shrink-0 mt-0.5"></i>
-              <span>Tercer Anillo, Santa Cruz de la Sierra, Bolivia</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="phone" class="w-4 h-4 text-inst-green shrink-0 mt-0.5"></i>
-              <span>Uniforme :+591 69089236 · Información : +591 62193905</span>
-            </li>
-            <li class="flex items-start gap-2">
-              <i data-lucide="shield-check" class="w-4 h-4 text-inst-goldBright shrink-0 mt-0.5"></i>
-              <span>Licencia para alumno(Regencia) : +591 74170131</span>
-            </li>
-          </ul>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <article class="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
+        <img
+          src="[https://lh3.googleusercontent.com/d/1T2JFcbK6FA8aMra1KM05-NAbVfwEA4-j](https://lh3.googleusercontent.com/d/1T2JFcbK6FA8aMra1KM05-NAbVfwEA4-j)"
+          alt="Fachada del Nivel Inicial / Kinder"
+          class="w-full h-48 object-cover cursor-pointer"
+          onclick="abrirVisor(this.src, this.alt)"
+        >
+        <div class="p-4">
+          <h3 class="font-bold text-lg text-green-900">Nivel Inicial</h3>
+          <p class="text-sm text-gray-600 mt-1">Espacios seguros, cercanos y estimulantes para el aprendizaje temprano y la convivencia.</p>
         </div>
+      </article>
 
+      <article class="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
+        <img
+          src="[https://lh3.googleusercontent.com/d/1Yi9SlIqLrSHLR_NTHXgMoWhPjsND_SoY](https://lh3.googleusercontent.com/d/1Yi9SlIqLrSHLR_NTHXgMoWhPjsND_SoY)"
+          alt="Estudiantes del Nivel Inicial en actividad"
+          class="w-full h-48 object-cover cursor-pointer"
+          onclick="abrirVisor(this.src, this.alt)"
+        >
+        <div class="p-4">
+          <h3 class="font-bold text-lg text-green-900">Formación Integral</h3>
+          <p class="text-sm text-gray-600 mt-1">Acompañamiento cercano que une disciplina, respeto, creatividad y excelencia escolar.</p>
+        </div>
+      </article>
+
+      <article class="rounded-2xl border border-gray-200 bg-white overflow-hidden shadow-sm">
+        <img
+          src="[https://lh3.googleusercontent.com/d/1-9M48wxYtUfKI6owmY6NibcT1nURzL-g](https://lh3.googleusercontent.com/d/1-9M48wxYtUfKI6owmY6NibcT1nURzL-g)"
+          alt="Plantel docente del Colegio Bautista Boliviano Brasileño"
+          class="w-full h-48 object-cover cursor-pointer"
+          onclick="abrirVisor(this.src, this.alt)"
+        >
+        <div class="p-4">
+          <h3 class="font-bold text-lg text-green-900">Plantel Docente</h3>
+          <p class="text-sm text-gray-600 mt-1">Educadores dedicados a orientar a cada alumno y fortalecer el vínculo con las familias.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Catálogo de Uniformes (Carrusel horizontal deslizable) -->
+  <section id="uniformes" class="py-12 bg-gray-50/70 border-b border-gray-200">
+    <div class="max-w-6xl mx-auto px-4">
+      <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
         <div>
-          <h4 class="text-xs font-extrabold tracking-wide text-inst-green mb-3">
-            Accesos Rápidos
-          </h4>
-          <div class="flex flex-wrap gap-2">
-            <a href="#inicio" class="force-white bg-white border border-[#084D0B]/25 hover:border-inst-green text-inst-green text-xs font-bold px-3.5 py-2 rounded-xl transition">Inicio</a>
-            <a href="#historia" class="force-white bg-white border border-[#084D0B]/25 hover:border-inst-green text-inst-green text-xs font-bold px-3.5 py-2 rounded-xl transition">Historia</a>
-            <a href="#uniformes" class="force-white bg-white border border-[#084D0B]/25 hover:border-inst-green text-inst-green text-xs font-bold px-3.5 py-2 rounded-xl transition">Uniformes</a>
-            <a href="#actividades-2026" class="force-white bg-white border border-[#084D0B]/25 hover:border-inst-green text-inst-green text-xs font-bold px-3.5 py-2 rounded-xl transition">Actividades 2026</a>
-            <a href="#logros-2026" class="force-white bg-white border border-[#084D0B]/25 hover:border-inst-green text-inst-green text-xs font-bold px-3.5 py-2 rounded-xl transition">Logros 2026</a>
-            <a href="#contactos" class="force-white bg-white border border-[#084D0B]/25 hover:border-inst-green text-inst-green text-xs font-bold px-3.5 py-2 rounded-xl transition">Contactos</a>
+          <p class="text-xs font-bold uppercase tracking-wider text-amber-600">Catálogo Escolar</p>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-green-950">Uniformes Institucionales</h2>
+        </div>
+        <p class="text-xs sm:text-sm text-gray-500">Desliza horizontalmente en el celular para ver todos los modelos · Toca para ampliar</p>
+      </div>
+
+      <div class="flex gap-4 overflow-x-auto no-scrollbar pb-3 snap-x snap-mandatory">
+        <!-- Uniforme 1 -->
+        <div class="min-w-[260px] sm:min-w-[290px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden shrink-0 flex flex-col justify-between">
+          <div>
+            <img
+              src="[https://lh3.googleusercontent.com/d/1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3](https://lh3.googleusercontent.com/d/1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3)"
+              alt="Uniforme Institucional C.B.B.B."
+              class="w-full h-52 object-cover cursor-pointer"
+              onclick="abrirVisor(this.src, this.alt)"
+            >
+            <div class="p-4">
+              <span class="text-xs font-bold text-green-800 bg-green-50 px-2.5 py-0.5 rounded-full">Oficial</span>
+              <h3 class="font-bold text-base text-gray-900 mt-2">Uniforme Regular C.B.B.B.</h3>
+              <p class="text-xs text-gray-600 mt-1">Presentación institucional para clases regulares y actos oficiales.</p>
+              <p class="text-lg font-extrabold text-green-900 mt-3">Consultar precio <span class="text-xs font-normal text-gray-500">(Bs)</span></p>
+            </div>
+          </div>
+          <div class="px-4 pb-4">
+            <a href="[https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Regular%20del%20Colegio%20Bautista](https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Regular%20del%20Colegio%20Bautista)." target="_blank" rel="noopener" class="block text-center w-full py-2.5 rounded-xl bg-green-800 text-white text-xs font-bold hover:bg-green-900 transition">
+              Consultar por WhatsApp
+            </a>
           </div>
         </div>
-      </div>
 
-      <div class="pt-6 flex flex-col sm:flex-row justify-between items-center gap-2 text-xs text-inst-muted">
-        <span>Colegio Bautista Boliviano Brasileño · Santa Cruz, Bolivia</span>
-        <span class="font-semibold text-inst-green">Blanco · Verde Institucional · Amarillo Dorado</span>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Modal informativo para detalles de uniformes -->
-  <div id="info-modal" class="hidden fixed inset-0 z-50 bg-black/30 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="force-white bg-white border-2 border-inst-green rounded-2xl max-w-md w-full p-6" style="background-color: #FFFFFF !important;">
-      <div class="flex items-start justify-between gap-3 mb-3">
-        <span class="card-title-exact inline-block bg-inst-goldBright text-inst-green text-[10px] font-extrabold tracking-wide px-2.5 py-1 rounded-md">
-          Detalle de Uniforme
-        </span>
-        <button type="button" onclick="closeUniformInfo()" aria-label="Cerrar ventana" class="p-1.5 rounded-lg text-inst-green hover:bg-[#084D0B]/10 transition">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-      <h3 id="modal-title" class="card-title-exact font-serif text-xl font-bold text-inst-green mb-2"></h3>
-      <p id="modal-price" class="card-title-exact text-sm font-extrabold text-inst-forest mb-2"></p>
-      <p class="text-xs sm:text-sm text-inst-muted leading-relaxed mb-5">
-        Consulta la disponibilidad de tallas directamente por WhatsApp al +591 69089236.
-      </p>
-      <button type="button" onclick="closeUniformInfo()" class="w-full bg-inst-green hover:bg-inst-moss text-white font-bold py-2.5 rounded-xl text-sm transition">
-        Entendido
-      </button>
-    </div>
-  </div>
-
-  <!-- Visor ampliado de fotografías (modelos, uniformes, actividades y logros) -->
-  <div id="lightbox-modal" class="hidden fixed inset-0 z-50 bg-black/75 flex items-center justify-center p-3 sm:p-6" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
-    <div class="force-white bg-white border-2 border-inst-green rounded-2xl max-w-3xl w-full p-4 sm:p-6" style="background-color: #FFFFFF !important;">
-      <div class="flex items-center justify-between gap-3 mb-3">
-        <div>
-          <span class="card-title-exact inline-block bg-inst-goldBright text-inst-green text-[10px] font-extrabold tracking-wide px-2.5 py-0.5 rounded-md mb-1">
-            Vista Ampliada
-          </span>
-          <h3 id="lightbox-title" class="card-title-exact font-serif text-base sm:text-xl font-bold text-inst-green"></h3>
+        <!-- Uniforme 2 -->
+        <div class="min-w-[260px] sm:min-w-[290px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden shrink-0 flex flex-col justify-between">
+          <div>
+            <img
+              src="[https://lh3.googleusercontent.com/d/1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe](https://lh3.googleusercontent.com/d/1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe)"
+              alt="Uniforme Blanco C.B.B.B."
+              class="w-full h-52 object-cover cursor-pointer"
+              onclick="abrirVisor(this.src, this.alt)"
+            >
+            <div class="p-4">
+              <span class="text-xs font-bold text-amber-800 bg-amber-50 px-2.5 py-0.5 rounded-full">Gala / Especial</span>
+              <h3 class="font-bold text-base text-gray-900 mt-2">Uniforme Blanco</h3>
+              <p class="text-xs text-gray-600 mt-1">Modelo blanco institucional para actividades y fechas especiales.</p>
+              <p class="text-lg font-extrabold text-green-900 mt-3">Consultar precio <span class="text-xs font-normal text-gray-500">(Bs)</span></p>
+            </div>
+          </div>
+          <div class="px-4 pb-4">
+            <a href="[https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Blanco%20del%20Colegio%20Bautista](https://wa.me/59133425034?text=Hola%2C%20quisiera%20consultar%20disponibilidad%20y%20precio%20del%20Uniforme%20Blanco%20del%20Colegio%20Bautista)." target="_blank" rel="noopener" class="block text-center w-full py-2.5 rounded-xl bg-green-800 text-white text-xs font-bold hover:bg-green-900 transition">
+              Consultar por WhatsApp
+            </a>
+          </div>
         </div>
-        <button type="button" onclick="closeImageLightbox()" aria-label="Cerrar visor de imagen" class="p-2 rounded-xl force-white bg-white border border-[#084D0B]/25 text-inst-green hover:border-inst-green transition">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
 
-      <div class="relative force-white bg-white border border-[#084D0B]/20 rounded-xl overflow-hidden flex items-center justify-center min-h-[260px] sm:min-h-[400px] max-h-[65vh] p-2 sm:p-4" style="background-color: #FFFFFF !important;">
-        <div id="lightbox-stage" class="w-full h-full flex flex-col items-center justify-center">
-          <img
-            id="lightbox-img"
-            src=""
-            alt=""
-            class="max-h-[54vh] w-auto max-w-full object-contain rounded-lg"
-          >
-          <p id="lightbox-status" class="hidden mt-2 text-[11px] font-semibold text-inst-muted text-center"></p>
-        </div>
-        <button
-          id="lightbox-prev-btn"
-          type="button"
-          onclick="stepLightbox(-1)"
-          aria-label="Imagen anterior"
-          class="z-10 absolute left-2 sm:left-3 top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition"
-          style="background-color: #FFFFFF !important;"
-        >
-          <i data-lucide="chevron-left" class="w-5 h-5"></i>
-        </button>
-        <button
-          id="lightbox-next-btn"
-          type="button"
-          onclick="stepLightbox(1)"
-          aria-label="Siguiente imagen"
-          class="z-10 absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-xl force-white bg-white border border-[#084D0B]/30 text-inst-green hover:border-inst-green flex items-center justify-center transition"
-          style="background-color: #FFFFFF !important;"
-        >
-          <i data-lucide="chevron-right" class="w-5 h-5"></i>
-        </button>
-      </div>
-
-      <div class="mt-3 flex flex-wrap items-center justify-between gap-2 text-xs text-inst-muted">
-        <span id="lightbox-counter" class="font-bold text-inst-green"></span>
-        <div class="flex items-center gap-3">
-          <a
-            id="lightbox-drive-link"
-            href="#"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="font-bold text-inst-green hover:text-inst-moss underline underline-offset-4"
-          >
-            Abrir en Google Drive
-          </a>
-          <span class="hidden sm:inline">Usa las flechas o Esc para cerrar</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Modal de consulta rápida -->
-  <div id="contact-modal" class="hidden fixed inset-0 z-50 bg-black/30 flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="contact-modal-title">
-    <div class="force-white bg-white border-2 border-inst-green rounded-2xl max-w-md w-full p-6" style="background-color: #FFFFFF !important;">
-      <div class="flex items-start justify-between gap-3 mb-3">
-        <span class="card-title-exact inline-block bg-inst-goldBright text-inst-green text-[10px] font-extrabold tracking-wide px-2.5 py-1 rounded-md">
-          Atención Institucional
-        </span>
-        <button type="button" onclick="closeContactModal()" aria-label="Cerrar consulta" class="p-1.5 rounded-lg text-inst-green hover:bg-[#084D0B]/10 transition">
-          <i data-lucide="x" class="w-5 h-5"></i>
-        </button>
-      </div>
-      <h3 id="contact-modal-title" class="card-title-exact font-serif text-xl font-bold text-inst-green mb-2">
-        Consulta Rápida · CBBB
-      </h3>
-      <p class="text-xs sm:text-sm text-inst-muted leading-relaxed mb-4">
-        Consulta sobre información general, actividades o logros 2026:
-      </p>
-
-      <div class="space-y-3 mb-4">
-        <input
-          id="quick-query-input"
-          type="text"
-          placeholder="Escribe tu consulta aquí..."
-          class="w-full force-white bg-white border border-[#084D0B]/30 focus:border-inst-green rounded-xl px-3.5 py-2.5 text-xs sm:text-sm text-inst-ink outline-none"
-        >
-        <p id="quick-query-status" class="hidden text-xs font-bold text-inst-green bg-white border border-inst-goldBright rounded-xl px-3 py-2"></p>
-      </div>
-
-      <div class="flex flex-col sm:flex-row gap-2">
-        <button
-          type="button"
-          onclick="prepareWhatsappMessage()"
-          class="flex-1 bg-inst-green hover:bg-inst-moss text-white font-bold py-2.5 px-4 rounded-xl text-xs sm:text-sm transition inline-flex items-center justify-center gap-2"
-        >
-          <i data-lucide="send" class="w-4 h-4 text-inst-goldBright"></i>
-          Preparar mensaje
-        </button>
-        <button
-          type="button"
-          onclick="closeContactModal()"
-          class="force-white bg-white border border-[#084D0B]/30 text-inst-green font-bold py-2.5 px-4 rounded-xl text-xs sm:text-sm transition"
-        >
-          Cerrar
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    // Inicializar iconos Lucide de forma segura
-    function initIcons() {
-      try {
-        if (window.lucide && typeof window.lucide.createIcons === 'function') {
-          window.lucide.createIcons();
-        }
-      } catch (err) {
-        console.error('Error al inicializar iconos:', err);
-      }
-    }
-
-    // Desplazar carruseles horizontales con botones flecha
-    function scrollCarousel(carouselId, direction) {
-      try {
-        const container = document.getElementById(carouselId);
-        if (!container) return;
-        const firstSlide = container.querySelector('.h-slide:not(.hidden)');
-        const step = firstSlide ? (firstSlide.getBoundingClientRect().width + 20) : 320;
-        container.scrollBy({
-          left: step * direction,
-          behavior: 'smooth'
-        });
-      } catch (err) {
-        console.error('Error al desplazar carrusel:', err);
-      }
-    }
-
-    // Construir lista ordenada de URLs directas de Google Drive para un ID de archivo
-    function getDriveCandidateUrls(driveId) {
-      if (!driveId) return [];
-      return [
-        'https://lh3.googleusercontent.com/d/' + driveId + '=w1200',
-        'https://drive.google.com/thumbnail?id=' + driveId + '&sz=w1200',
-        'https://drive.google.com/uc?export=view&id=' + driveId,
-        'https://lh3.googleusercontent.com/d/' + driveId
-      ];
-    }
-
-    // Generar un SVG ilustrativo nítido en blanco, verde y dorado cuando el navegador bloquea una foto externa
-    function buildIllustrativeFallbackDataUrl(titleText, driveId) {
-      const safeTitle = String(titleText || 'Colegio Bautista').replace(/[<>&"]/g, '');
-      const isLogo = /escudo/i.test(safeTitle);
-      const isFacade = /fachada/i.test(safeTitle);
-      const isUniform = /uniforme|polera|modelo/i.test(safeTitle);
-      const isGym = /gimnasia/i.test(safeTitle);
-      const isSwim = /nataci/i.test(safeTitle);
-      const isChem = /qu[ií]mica/i.test(safeTitle);
-
-      let badge = 'CBBB · Santa Cruz';
-      let accent = '#F6B700';
-      if (isLogo) badge = 'Escudo Oficial · Prov. 1:7';
-      else if (isFacade) badge = 'Campus Tercer Anillo · CBBB';
-      else if (isUniform) badge = 'Uniforme Institucional · CBBB';
-      else if (isGym) badge = 'Gimnasia 2026 · CBBB';
-      else if (isSwim) badge = 'Natación 2026 · CBBB';
-      else if (isChem) badge = 'Química 2026 · CBBB';
-      else if (/festicor/i.test(safeTitle)) badge = 'FESTICOR 2026 · CBBB';
-      else if (/fexpoarte/i.test(safeTitle)) badge = 'FEXPOARTE 2026 · CBBB';
-
-      const svg = `
-        <svg xmlns="http://www.w3.org/2000/svg" width="800" height="520" viewBox="0 0 800 520">
-          <rect width="800" height="520" rx="24" fill="#FFFFFF"/>
-          <rect x="20" y="20" width="760" height="480" rx="18" fill="#FFFFFF" stroke="#084D0B" stroke-width="3"/>
-          <rect x="20" y="20" width="760" height="14" rx="7" fill="${accent}"/>
-          <rect x="230" y="68" width="340" height="36" rx="18" fill="#084D0B"/>
-          <text x="400" y="91" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">${badge}</text>
-          <circle cx="400" cy="212" r="76" fill="#FFFFFF" stroke="#084D0B" stroke-width="4"/>
-          <circle cx="400" cy="212" r="62" fill="${accent}" opacity="0.24"/>
-          <path d="M366 202 L400 170 L434 202 L422 202 L422 246 L378 246 L378 202 Z" fill="#084D0B"/>
-          <text x="400" y="332" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#084D0B" text-anchor="middle">${safeTitle.slice(0, 44)}</text>
-          <text x="400" y="370" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#374151" text-anchor="middle">Colegio Bautista Boliviano Brasileño</text>
-          <text x="400" y="402" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#18530E" text-anchor="middle">Santa Cruz de la Sierra · Bolivia</text>
-        </svg>
-      `.trim();
-      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
-    }
-
-    // Sincronizar fondo de portada con la imagen o fallback SVG sin dejar iconos rotos visibles
-    function applyHeroFacadeBackground(imgEl) {
-      try {
-        const bgEl = document.getElementById('hero-facade-bg');
-        if (!bgEl || !imgEl || !imgEl.src) return;
-        const safeUrl = String(imgEl.src).replace(/"/g, '%22');
-        bgEl.style.backgroundImage = 'url("' + safeUrl + '")';
-      } catch (err) {
-        console.error('Error al actualizar fondo de portada:', err);
-      }
-    }
-
-    // Respaldo rápido en móviles/Vercel: si Google Drive falla o es bloqueado, pasa directo al SVG ilustrativo limpio
-    function handleDriveImageError(imgElement, labelText) {
-      try {
-        if (!imgElement) return;
-        const driveId = imgElement.getAttribute('data-drive-id');
-        const candidates = getDriveCandidateUrls(driveId);
-        const currentAttempt = parseInt(imgElement.getAttribute('data-drive-attempt') || '0', 10);
-
-        if (currentAttempt < candidates.length) {
-          imgElement.setAttribute('data-drive-attempt', String(currentAttempt + 1));
-          imgElement.src = candidates[currentAttempt];
-          return;
-        }
-
-        const fallbackSvg = buildIllustrativeFallbackDataUrl(labelText || imgElement.alt, driveId);
-        if (imgElement.getAttribute('data-svg-fallback') !== '1') {
-          imgElement.setAttribute('data-svg-fallback', '1');
-          imgElement.onerror = null;
-          imgElement.src = fallbackSvg;
-          if (imgElement.id === 'hero-facade-img') {
-            applyHeroFacadeBackground(imgElement);
-          }
-        }
-      } catch (err) {
-        console.error('Error al cargar imagen de Google Drive:', err);
-      }
-    }
-
-    // Cambiar fotografía dentro de galerías (FEXPOARTE "SARELY" 2026 y FESTICOR 2026)
-    function switchGalleryPhoto(imgId, counterId, driveId, photoNum, totalPhotos, labelText, btnEl) {
-      try {
-        const img = document.getElementById(imgId);
-        const urls = getDriveCandidateUrls(driveId);
-        if (img) {
-          img.setAttribute('data-drive-id', driveId);
-          img.setAttribute('data-drive-attempt', '1');
-          img.removeAttribute('data-svg-fallback');
-          img.onerror = function () {
-            handleDriveImageError(img, labelText);
-          };
-          img.alt = labelText;
-          img.src = urls[0] || buildIllustrativeFallbackDataUrl(labelText, driveId);
-        }
-
-        const counterEl = document.getElementById(counterId);
-        if (counterEl) {
-          counterEl.textContent = 'Foto ' + photoNum + ' de ' + totalPhotos;
-        }
-
-        if (btnEl && btnEl.parentElement) {
-          Array.from(btnEl.parentElement.children).forEach(function (b) {
-            b.className = b.className
-              .replace('bg-inst-green text-white', 'force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green');
-          });
-          btnEl.className = btnEl.className
-            .replace('force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green', 'bg-inst-green text-white');
-        }
-      } catch (err) {
-        console.error('Error al cambiar fotografía de galería:', err);
-      }
-    }
-
-    // Menú móvil y cierre de modales con tecla Escape
-    document.addEventListener('DOMContentLoaded', function () {
-      initIcons();
-
-      const heroImg = document.getElementById('hero-facade-img');
-      if (heroImg && !heroImg.src) {
-        heroImg.src = buildIllustrativeFallbackDataUrl('Fachada Principal · CBBB', heroImg.getAttribute('data-drive-id'));
-      }
-      applyHeroFacadeBackground(heroImg);
-
-      document.querySelectorAll('img[data-drive-id]').forEach(function (img) {
-        const driveId = img.getAttribute('data-drive-id');
-        const urls = getDriveCandidateUrls(driveId);
-        if (urls.length > 0 && img.getAttribute('data-drive-attempt') === null) {
-          img.setAttribute('data-drive-attempt', '1');
-          img.src = urls[0];
-        }
-      });
-
-      const menuBtn = document.getElementById('mobile-menu-btn');
-      const mobileMenu = document.getElementById('mobile-menu');
-      if (menuBtn && mobileMenu) {
-        menuBtn.addEventListener('click', function () {
-          mobileMenu.classList.toggle('hidden');
-        });
-      }
-
-      document.querySelectorAll('.mobile-nav-link').forEach(function (link) {
-        link.addEventListener('click', function () {
-          if (mobileMenu) mobileMenu.classList.add('hidden');
-        });
-      });
-
-      document.addEventListener('keydown', function (event) {
-        if (event.key === 'Escape') {
-          closeUniformInfo();
-          closeContactModal();
-          closeImageLightbox();
-        } else if (!document.getElementById('lightbox-modal')?.classList.contains('hidden')) {
-          if (event.key === 'ArrowLeft') stepLightbox(-1);
-          if (event.key === 'ArrowRight') stepLightbox(1);
-        }
-      });
-    });
-
-    // Alternar vista entre polera y modelo dentro de las tarjetas de uniformes
-    function switchUniformView(imgId, driveId, labelText, btnEl) {
-      try {
-        const img = document.getElementById(imgId);
-        const urls = getDriveCandidateUrls(driveId);
-        if (img) {
-          img.setAttribute('data-drive-id', driveId);
-          img.setAttribute('data-drive-attempt', '1');
-          img.removeAttribute('data-svg-fallback');
-          img.onerror = function () {
-            handleDriveImageError(img, labelText);
-          };
-          img.alt = labelText;
-          img.src = urls[0] || buildIllustrativeFallbackDataUrl(labelText, driveId);
-        }
-
-        if (btnEl && btnEl.parentElement) {
-          Array.from(btnEl.parentElement.children).forEach(function (b) {
-            b.className = b.className
-              .replace('bg-inst-green text-white', 'force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green');
-          });
-          btnEl.className = btnEl.className
-            .replace('force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green', 'bg-inst-green text-white');
-        }
-      } catch (err) {
-        console.error('Error al alternar vista de uniforme:', err);
-      }
-    }
-
-    // Colección de imágenes ampliables por grupo para navegar con anterior/siguiente
-    const LIGHTBOX_GROUPS = {
-      uniforms: [
-        { driveId: '1WwUlPU29Jn_6cQR2c1aGJGSed-rcZxe3', title: 'Imagen modelo' },
-        { driveId: '1xeo5wANWEJ_8J4kdQ8mZnCfJXkPgXNfe', title: 'Uniforme Blanco' },
-        { driveId: '1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF', title: 'Uniforme de Educación Física' }
-      ],
-      activities: [
-        { driveId: '1zVVxU_NVtjG9NER6CU4eUgrhnF2bg_dY', title: 'FEXPOARTE "SARELY" 2026 · Foto 1 de 4' },
-        { driveId: '1cEL69bcHB-mnJ1a4OPU7w-4oKfzANpla', title: 'FEXPOARTE "SARELY" 2026 · Foto 2 de 4' },
-        { driveId: '126uHfey2DXp3j2z2EG33UipV9x_0XvB-', title: 'FEXPOARTE "SARELY" 2026 · Foto 3 de 4' },
-        { driveId: '10ipfzaCG4ninRqv8UBmkTr9_oJQ-y3h9', title: 'FEXPOARTE "SARELY" 2026 · Foto 4 de 4' },
-        { driveId: '1XHZqoOJyjd9CIsINSRAsXsR6gNf20gXN', title: 'Día de la familia' },
-        { driveId: '1IAgC5MuldnJSvZzamwK2kZyz7KO5LKJ3', title: 'Noche de campeones' }
-      ],
-      achievements: [
-        { driveId: '1aiMcEIBizgEaisTvFmxd3yOCiGAMtteN', title: '🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆 · Foto 1 de 3' },
-        { driveId: '1xlBVolEXsWjygZzy-YzM7O_mOXiLVZaz', title: '🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆 · Foto 2 de 3' },
-        { driveId: '1ie_39sH5T5Vk7eLctVTtK8zLaQate-Rv', title: '🏆🎶 ¡ORGULLO CBBB! CAMPEONES DEL FESTICOR 2026 🎶🏆 · Foto 3 de 3' },
-        { driveId: '1-vtQaHh9z-V_pDo8pxgnm4oQ0RowSqU1', title: 'Campeona natación · Victoria Micaela Núñez' },
-        { driveId: '1VGG5Y_N5LufF82tAt7ljb-i6HyTtE8hA', title: 'Campeones Química' },
-        { driveId: '1HLputv-n9Q4JcBWWgmjsNaqDjwjP9vfF', title: 'Campeona de gimnasia · Bruna Leticia Aguilar Paniagua' }
-      ]
-    };
-
-    let activeLightboxGroup = 'uniforms';
-    let activeLightboxIndex = 0;
-
-    function loadLightboxItemWithFallback(item) {
-      const lbImg = document.getElementById('lightbox-img');
-      const statusEl = document.getElementById('lightbox-status');
-      const driveLink = document.getElementById('lightbox-drive-link');
-      if (!lbImg || !item) return;
-
-      if (driveLink) {
-        driveLink.href = item.driveId
-          ? ('https://drive.google.com/file/d/' + item.driveId + '/view?usp=drivesdk')
-          : '#inicio';
-      }
-
-      if (statusEl) {
-        statusEl.textContent = 'Cargando imagen...';
-        statusEl.classList.remove('hidden');
-      }
-
-      const candidates = getDriveCandidateUrls(item.driveId);
-      const fallbackSvg = buildIllustrativeFallbackDataUrl(item.title, item.driveId);
-      let attemptIdx = 0;
-
-      function tryNextUrl() {
-        if (attemptIdx < candidates.length) {
-          const nextUrl = candidates[attemptIdx];
-          attemptIdx += 1;
-          lbImg.onload = function () {
-            if (statusEl) {
-              statusEl.classList.add('hidden');
-            }
-          };
-          lbImg.onerror = function () {
-            tryNextUrl();
-          };
-          lbImg.src = nextUrl;
-        } else {
-          lbImg.onload = null;
-          lbImg.onerror = null;
-          lbImg.src = fallbackSvg;
-          if (statusEl) {
-            statusEl.textContent = 'Vista previa institucional mostrada (puedes abrir el archivo original en Google Drive).';
-            statusEl.classList.remove('hidden');
-          }
-        }
-      }
-
-      lbImg.alt = item.title;
-      tryNextUrl();
-    }
-
-    function renderLightboxSlide() {
-      const items = LIGHTBOX_GROUPS[activeLightboxGroup] || [];
-      if (!items.length) return;
-      activeLightboxIndex = ((activeLightboxIndex % items.length) + items.length) % items.length;
-      const item = items[activeLightboxIndex];
-
-      const lbTitle = document.getElementById('lightbox-title');
-      const lbCounter = document.getElementById('lightbox-counter');
-      const prevBtn = document.getElementById('lightbox-prev-btn');
-      const nextBtn = document.getElementById('lightbox-next-btn');
-
-      if (lbTitle) lbTitle.textContent = item.title;
-      if (lbCounter) lbCounter.textContent = (activeLightboxIndex + 1) + ' / ' + items.length;
-
-      loadLightboxItemWithFallback(item);
-
-      const showNav = items.length > 1;
-      if (prevBtn) prevBtn.classList.toggle('hidden', !showNav);
-      if (nextBtn) nextBtn.classList.toggle('hidden', !showNav);
-    }
-
-    function openImageLightbox(sourceImgId, fallbackTitle, groupName) {
-      try {
-        const modal = document.getElementById('lightbox-modal');
-        const sourceImg = document.getElementById(sourceImgId);
-        const currentDriveId = sourceImg ? sourceImg.getAttribute('data-drive-id') : '';
-        const groupKey = LIGHTBOX_GROUPS[groupName] ? groupName : 'uniforms';
-        const items = LIGHTBOX_GROUPS[groupKey];
-
-        activeLightboxGroup = groupKey;
-        const foundIdx = items.findIndex(function (entry) {
-          return entry.driveId === currentDriveId;
-        });
-
-        if (foundIdx >= 0) {
-          activeLightboxIndex = foundIdx;
-          if (fallbackTitle) {
-            items[foundIdx].title = fallbackTitle;
-          }
-        } else {
-          items[0] = {
-            driveId: currentDriveId || items[0].driveId,
-            title: fallbackTitle || (sourceImg ? sourceImg.alt : 'Fotografía')
-          };
-          activeLightboxIndex = 0;
-        }
-
-        if (modal) modal.classList.remove('hidden');
-        renderLightboxSlide();
-        initIcons();
-      } catch (err) {
-        console.error('Error al abrir visor de imagen:', err);
-      }
-    }
-
-    function stepLightbox(delta) {
-      try {
-        activeLightboxIndex += delta;
-        renderLightboxSlide();
-      } catch (err) {
-        console.error('Error al cambiar imagen en visor:', err);
-      }
-    }
-
-    function closeImageLightbox() {
-      try {
-        const modal = document.getElementById('lightbox-modal');
-        if (modal) modal.classList.add('hidden');
-      } catch (err) {
-        console.error('Error al cerrar visor de imagen:', err);
-      }
-    }
-
-    // Actualizar indicadores inferiores de posición en móvil
-    function updateDots(carouselId, dotsId) {
-      try {
-        const container = document.getElementById(carouselId);
-        const dotsWrap = document.getElementById(dotsId);
-        if (!container || !dotsWrap) return;
-
-        const visibleSlides = Array.from(container.querySelectorAll('.h-slide:not(.hidden)'));
-        const dots = Array.from(dotsWrap.children);
-        if (visibleSlides.length === 0 || dots.length === 0) return;
-
-        const scrollLeft = container.scrollLeft;
-        const slideWidth = visibleSlides[0].getBoundingClientRect().width + 16;
-        const activeIndex = Math.max(0, Math.min(dots.length - 1, Math.round(scrollLeft / slideWidth)));
-
-        dots.forEach(function (dot, idx) {
-          if (idx === activeIndex) {
-            dot.className = 'w-6 h-2 rounded-full bg-inst-green transition-all';
-          } else {
-            dot.className = 'w-2 h-2 rounded-full bg-[#084D0B]/25 transition-all';
-          }
-        });
-      } catch (err) {
-        console.error('Error al actualizar indicadores:', err);
-      }
-    }
-
-    // Filtrar tarjetas de uniformes
-    function filterUniforms(category, btnElement) {
-      try {
-        document.querySelectorAll('.filter-btn').forEach(function (btn) {
-          btn.className = 'filter-btn force-white bg-white text-inst-ink border border-[#084D0B]/25 hover:border-inst-green px-3.5 py-1.5 rounded-xl text-xs font-bold transition';
-        });
-        if (btnElement) {
-          btnElement.className = 'filter-btn bg-inst-green text-white px-3.5 py-1.5 rounded-xl text-xs font-bold transition';
-        }
-
-        document.querySelectorAll('.uniform-card').forEach(function (card) {
-          const cardCat = card.getAttribute('data-category');
-          if (category === 'todos' || cardCat === category) {
-            card.classList.remove('hidden');
-          } else {
-            card.classList.add('hidden');
-          }
-        });
-
-        const carousel = document.getElementById('uniforms-carousel');
-        if (carousel) carousel.scrollLeft = 0;
-        updateDots('uniforms-carousel', 'uniforms-dots');
-      } catch (err) {
-        console.error('Error al filtrar uniformes:', err);
-      }
-    }
-
-    // Construir enlace directo de WhatsApp para uniformes (+591 69089236) con talla y uniforme elegidos
-    function buildWhatsappSizeUrl(uniformName, sizeLabel) {
-      const cleanUniform = uniformName || 'el uniforme del Colegio Bautista Boliviano Brasileño';
-      const cleanSize = sizeLabel || 'Talla 4';
-      const message = 'Hola, quisiera saber si hay disponibilidad de la ' + cleanSize + ' en ' + cleanUniform + '.';
-      return 'https://wa.me/59169089236?text=' + encodeURIComponent(message);
-    }
-
-    // Sincronizar selector de talla de una tarjeta específica con su enlace de WhatsApp
-    function syncCardSize(uniformName, sizeLabel, linkId) {
-      try {
-        const linkEl = document.getElementById(linkId);
-        if (linkEl) {
-          linkEl.href = buildWhatsappSizeUrl(uniformName, sizeLabel);
-        }
-      } catch (err) {
-        console.error('Error al sincronizar talla de tarjeta:', err);
-      }
-    }
-
-    // Abrir y cerrar modal de detalles de uniforme
-    function openUniformInfo(titleText) {
-      
+        <!-- Uniforme 3 -->
+        <div class="min-w-[260px] sm:min-w-[290px] snap-start bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden shrink-0 flex flex-col justify-between">
+          <div>
+            <img
+              src="[https://lh3.googleusercontent.com/d/1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF](https://lh3.googleusercontent.com/d/1Nvsk7eNYvvp1xa_zyWpUhgbkp1YiBILF)"
+              alt="Uniforme Deportivo / Física C.B.B.B."
+              class="w-full h-52 object-cover cursor-pointer"
