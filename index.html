@@ -191,17 +191,25 @@
 
   <!-- Portada con fachada principal clara -->
   <section id="inicio" class="relative force-white bg-white border-b border-[#084D0B]/20 overflow-hidden" style="background-color: #FFFFFF !important;">
+    <!-- Contenedor de fondo limpio sin texto alt roto -->
+    <div
+      id="hero-facade-bg"
+      aria-hidden="true"
+      class="hero-facade absolute inset-0 w-full h-full opacity-25 pointer-events-none"
+    ></div>
     <img
       id="hero-facade-img"
       src="https://drive.google.com/uc?export=view&id=1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy"
       data-drive-id="1Pi-Kxm-egOz4Md5IbgQ3Kz85KUUFTwXy"
-      alt="Fachada principal del Colegio Bautista Boliviano Brasileño"
-      class="hero-facade absolute inset-0 w-full h-full object-cover opacity-85 pointer-events-none"
+      alt=""
+      aria-hidden="true"
+      onload="applyHeroFacadeBackground(this)"
       onerror="handleDriveImageError(this, 'Fachada Principal · CBBB')"
+      class="hidden pointer-events-none"
     >
 
     <!-- Velo blanco suave para conservar claridad de la fachada -->
-    <div class="absolute inset-0 bg-white/45 pointer-events-none"></div>
+    <div class="absolute inset-0 bg-white/55 pointer-events-none"></div>
 
     <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-24 text-center">
       <div class="inline-flex items-center gap-2 force-white bg-white border border-inst-goldBright px-4 py-1.5 rounded-full text-[11px] sm:text-xs font-extrabold tracking-wide text-inst-green mb-4 sm:mb-6" style="background-color: #FFFFFF !important;">
@@ -507,7 +515,7 @@ Talla 2XL : 135bs</p>
           </div>
         </article>
 
-        <!-- Uniforme de Educación Física (sin mayúsculas forzadas) -->
+        <!-- Uniforme de Educación Física -->
         <article class="uniform-card h-slide w-[85%] sm:w-[46%] lg:w-[32%] force-white bg-white rounded-2xl border border-[#084D0B]/20 overflow-hidden flex flex-col justify-between" data-category="deportivo" data-uniform-name="Uniforme de Educación Física" style="background-color: #FFFFFF !important;">
           <div>
             <div class="relative h-56 sm:h-64 force-white bg-white border-b border-[#084D0B]/15 flex items-center justify-center p-4" style="background-color: #FFFFFF !important;">
@@ -1360,23 +1368,6 @@ Talla 2XL : 135bs</p>
       }
     }
 
-    // Respaldo visual limpio en blanco puro cuando no carga una imagen
-    function handleImageFallback(imgElement, labelText) {
-      try {
-        if (!imgElement || !imgElement.parentElement) return;
-        const placeholder = document.createElement('div');
-        placeholder.className = 'w-full h-full force-white bg-white flex flex-col items-center justify-center text-center p-4 text-inst-green';
-        placeholder.style.backgroundColor = '#FFFFFF';
-        placeholder.innerHTML = `
-          <span class="card-title-exact text-xs font-extrabold tracking-wide text-inst-green border border-[#084D0B]/30 px-3 py-1 rounded-lg mb-1.5">Colegio Bautista</span>
-          <span class="card-title-exact text-xs font-semibold text-inst-muted">${labelText || 'Imagen institucional'}</span>
-        `;
-        imgElement.replaceWith(placeholder);
-      } catch (err) {
-        console.error('Error en respaldo de imagen:', err);
-      }
-    }
-
     // Construir lista ordenada de URLs directas de Google Drive para un ID de archivo
     function getDriveCandidateUrls(driveId) {
       if (!driveId) return [];
@@ -1388,9 +1379,11 @@ Talla 2XL : 135bs</p>
       ];
     }
 
-    // Generar un SVG ilustrativo limpio en blanco, verde y dorado cuando el navegador bloquea una foto externa
+    // Generar un SVG ilustrativo nítido en blanco, verde y dorado cuando el navegador bloquea una foto externa
     function buildIllustrativeFallbackDataUrl(titleText, driveId) {
       const safeTitle = String(titleText || 'Colegio Bautista').replace(/[<>&"]/g, '');
+      const isLogo = /escudo/i.test(safeTitle);
+      const isFacade = /fachada/i.test(safeTitle);
       const isUniform = /uniforme|polera|modelo/i.test(safeTitle);
       const isGym = /gimnasia/i.test(safeTitle);
       const isSwim = /nataci/i.test(safeTitle);
@@ -1398,7 +1391,9 @@ Talla 2XL : 135bs</p>
 
       let badge = 'CBBB · Santa Cruz';
       let accent = '#F6B700';
-      if (isUniform) badge = 'Uniforme Institucional · CBBB';
+      if (isLogo) badge = 'Escudo Oficial · Prov. 1:7';
+      else if (isFacade) badge = 'Campus Tercer Anillo · CBBB';
+      else if (isUniform) badge = 'Uniforme Institucional · CBBB';
       else if (isGym) badge = 'Gimnasia 2026 · CBBB';
       else if (isSwim) badge = 'Natación 2026 · CBBB';
       else if (isChem) badge = 'Química 2026 · CBBB';
@@ -1410,37 +1405,54 @@ Talla 2XL : 135bs</p>
           <rect width="800" height="520" rx="24" fill="#FFFFFF"/>
           <rect x="20" y="20" width="760" height="480" rx="18" fill="#FFFFFF" stroke="#084D0B" stroke-width="3"/>
           <rect x="20" y="20" width="760" height="14" rx="7" fill="${accent}"/>
-          <rect x="250" y="72" width="300" height="34" rx="17" fill="#084D0B"/>
-          <text x="400" y="94" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">${badge}</text>
-          <circle cx="400" cy="215" r="74" fill="#FFFFFF" stroke="#084D0B" stroke-width="4"/>
-          <circle cx="400" cy="215" r="62" fill="${accent}" opacity="0.22"/>
-          <path d="M368 205 L400 175 L432 205 L422 205 L422 246 L378 246 L378 205 Z" fill="#084D0B"/>
-          <text x="400" y="332" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#084D0B" text-anchor="middle">${safeTitle.slice(0, 44)}</text>
+          <rect x="230" y="68" width="340" height="36" rx="18" fill="#084D0B"/>
+          <text x="400" y="91" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">${badge}</text>
+          <circle cx="400" cy="212" r="76" fill="#FFFFFF" stroke="#084D0B" stroke-width="4"/>
+          <circle cx="400" cy="212" r="62" fill="${accent}" opacity="0.24"/>
+          <path d="M366 202 L400 170 L434 202 L422 202 L422 246 L378 246 L378 202 Z" fill="#084D0B"/>
+          <text x="400" y="332" font-family="Georgia, serif" font-size="27" font-weight="700" fill="#084D0B" text-anchor="middle">${safeTitle.slice(0, 44)}</text>
           <text x="400" y="370" font-family="Arial, sans-serif" font-size="15" font-weight="600" fill="#374151" text-anchor="middle">Colegio Bautista Boliviano Brasileño</text>
-          <text x="400" y="400" font-family="Arial, sans-serif" font-size="13" fill="#18530E" text-anchor="middle">ID Drive: ${String(driveId || 'institucional').slice(0, 28)}</text>
+          <text x="400" y="402" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#18530E" text-anchor="middle">Santa Cruz de la Sierra · Bolivia</text>
         </svg>
       `.trim();
       return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
     }
 
-    // Respaldo automático con múltiples rutas directas de Google Drive y fallback ilustrativo visible
+    // Sincronizar fondo de portada con la imagen o fallback SVG sin dejar iconos rotos visibles
+    function applyHeroFacadeBackground(imgEl) {
+      try {
+        const bgEl = document.getElementById('hero-facade-bg');
+        if (!bgEl || !imgEl || !imgEl.src) return;
+        const safeUrl = String(imgEl.src).replace(/"/g, '%22');
+        bgEl.style.backgroundImage = 'url("' + safeUrl + '")';
+      } catch (err) {
+        console.error('Error al actualizar fondo de portada:', err);
+      }
+    }
+
+    // Respaldo rápido en móviles/Vercel: si Google Drive falla o es bloqueado, pasa directo al SVG ilustrativo limpio
     function handleDriveImageError(imgElement, labelText) {
       try {
         if (!imgElement) return;
         const driveId = imgElement.getAttribute('data-drive-id');
         const candidates = getDriveCandidateUrls(driveId);
         const currentAttempt = parseInt(imgElement.getAttribute('data-drive-attempt') || '0', 10);
+
         if (currentAttempt < candidates.length) {
           imgElement.setAttribute('data-drive-attempt', String(currentAttempt + 1));
           imgElement.src = candidates[currentAttempt];
           return;
         }
+
+        const fallbackSvg = buildIllustrativeFallbackDataUrl(labelText || imgElement.alt, driveId);
         if (imgElement.getAttribute('data-svg-fallback') !== '1') {
           imgElement.setAttribute('data-svg-fallback', '1');
-          imgElement.src = buildIllustrativeFallbackDataUrl(labelText || imgElement.alt, driveId);
-          return;
+          imgElement.onerror = null;
+          imgElement.src = fallbackSvg;
+          if (imgElement.id === 'hero-facade-img') {
+            applyHeroFacadeBackground(imgElement);
+          }
         }
-        handleImageFallback(imgElement, labelText);
       } catch (err) {
         console.error('Error al cargar imagen de Google Drive:', err);
       }
@@ -1455,8 +1467,11 @@ Talla 2XL : 135bs</p>
           img.setAttribute('data-drive-id', driveId);
           img.setAttribute('data-drive-attempt', '1');
           img.removeAttribute('data-svg-fallback');
+          img.onerror = function () {
+            handleDriveImageError(img, labelText);
+          };
           img.alt = labelText;
-          img.src = urls[0] || ('https://drive.google.com/uc?export=view&id=' + driveId);
+          img.src = urls[0] || buildIllustrativeFallbackDataUrl(labelText, driveId);
         }
 
         const counterEl = document.getElementById(counterId);
@@ -1480,6 +1495,12 @@ Talla 2XL : 135bs</p>
     // Menú móvil y cierre de modales con tecla Escape
     document.addEventListener('DOMContentLoaded', function () {
       initIcons();
+
+      const heroImg = document.getElementById('hero-facade-img');
+      if (heroImg && !heroImg.src) {
+        heroImg.src = buildIllustrativeFallbackDataUrl('Fachada Principal · CBBB', heroImg.getAttribute('data-drive-id'));
+      }
+      applyHeroFacadeBackground(heroImg);
 
       document.querySelectorAll('img[data-drive-id]').forEach(function (img) {
         const driveId = img.getAttribute('data-drive-id');
@@ -1525,8 +1546,11 @@ Talla 2XL : 135bs</p>
           img.setAttribute('data-drive-id', driveId);
           img.setAttribute('data-drive-attempt', '1');
           img.removeAttribute('data-svg-fallback');
+          img.onerror = function () {
+            handleDriveImageError(img, labelText);
+          };
           img.alt = labelText;
-          img.src = urls[0] || ('https://drive.google.com/uc?export=view&id=' + driveId);
+          img.src = urls[0] || buildIllustrativeFallbackDataUrl(labelText, driveId);
         }
 
         if (btnEl && btnEl.parentElement) {
@@ -1609,7 +1633,7 @@ Talla 2XL : 135bs</p>
           lbImg.onerror = null;
           lbImg.src = fallbackSvg;
           if (statusEl) {
-            statusEl.textContent = 'Vista previa alternativa mostrada (puedes abrir el archivo original en Google Drive).';
+            statusEl.textContent = 'Vista previa institucional mostrada (puedes abrir el archivo original en Google Drive).';
             statusEl.classList.remove('hidden');
           }
         }
@@ -1768,14 +1792,4 @@ Talla 2XL : 135bs</p>
 
     // Abrir y cerrar modal de detalles de uniforme
     function openUniformInfo(titleText) {
-      try {
-        const modal = document.getElementById('info-modal');
-        const titleEl = document.getElementById('modal-title');
-        const priceEl = document.getElementById('modal-price');
-
-        if (titleEl) titleEl.textContent = titleText;
-        if (priceEl) priceEl.textContent = 'Precios por talla: Talla 4 - 8 (90bs) · Talla 10-14 (105bs) · Talla 16-M (115bs) · Talla L-XL (125bs) · Talla 2XL (135bs)';
-        if (modal) modal.classList.remove('hidden');
-        initIcons();
-      } catch (err) {
-        console.error
+      
